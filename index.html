@@ -1,0 +1,2343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Arabic & English SEO Meta Tags -->
+    <title>A-Calc | بوابة الحاسبات العربية الشاملة والأدوات الذكية</title>
+    <meta name="description" content="موقع A-Calc يوفر للمستخدم العربي أكثر من 16 حاسبة يومية مجانية وسهلة: حاسبة القروض ونسبة الاستقطاع، الودائع البنكية، السداد المبكر، الذهب والمصنعية، المقاضي الخليجية، ميزانية السفر، تكلفة البناء، التكييف، الأصباغ، والعملات.">
+    <meta name="keywords" content="حاسبة قروض, نسبة الاستقطاع DBR, حاسبة الودائع البنكية, فوائد الودائع, حاسبة الذهب والمصنعية, حاسبة المقاضي الخليج, ميزانية السفر, حاسبة البناء, محول القياسات, محول عملات, حاسبة العمر, حاسبة التكييف, سداد مبكر, A-Calc, Arabic calculators, bank deposit calculator, GCC grocery calculator, gold calculator, trip budget">
+    <meta name="author" content="A-Calc">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://a-calc.com/">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="A-Calc">
+    <meta property="og:title" content="A-Calc | بوابة الحاسبات العربية الشاملة">
+    <meta property="og:description" content="16 حاسبة يومية مجانية للمستخدم العربي: القروض، الودائع البنكية، الذهب، المقاضي، السفر، البناء، والقياسات مع مساعد ذكي.">
+    <meta property="og:url" content="https://a-calc.com/">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="A-Calc | بوابة الحاسبات العربية الشاملة">
+    <meta name="twitter:description" content="حاسبات مالية وهندسية ويومية مجانية وسريعة مع تحليل ذكي ومشاركة فورية.">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "A-Calc - بوابة الحاسبات العربية الشاملة",
+      "url": "https://a-calc.com/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "inLanguage": ["ar", "en"],
+      "description": "منصة عربية سهلة الاستخدام توفر حاسبات يومية شاملة للقروض، الودائع البنكية، الذهب، المقاضي، السفر، البناء، التكييف، والقياسات.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "OMR"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "info@a-calc.com",
+        "telephone": "+968-95511577",
+        "contactType": "customer support"
+      }
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Cairo', sans-serif; background-color: #f1f5f9; color: #0f172a; transition: all 0.25s ease; }
+        .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0f766e 100%); }
+        .bg-navy { background-color: #1e3a8a; }
+        .text-navy { color: #1e3a8a; }
+        .bg-teal { background-color: #0d9488; }
+        .text-teal { color: #0d9488; }
+        .card-elevated { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06); }
+        .btn { background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); color: white; padding: 0.8rem 1.5rem; border-radius: 0.65rem; width: 100%; font-weight: 700; transition: all 0.2s; margin-top: 10px; cursor: pointer; box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25); }
+        .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(13, 148, 136, 0.35); }
+        .btn-navy { background-color: #1e3a8a; color: white; padding: 0.55rem 1rem; border-radius: 0.5rem; font-size: 0.875rem; font-weight: 600; transition: all 0.2s; cursor: pointer; }
+        .btn-navy:hover { background-color: #172554; }
+        .btn-share { background-color: #25D366; color: white; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0.65rem 1.25rem; border-radius: 0.65rem; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+        .btn-share:hover { background-color: #128C7E; }
+        .input-field { width: 100%; padding: 0.6rem 0.8rem; border: 1.5px solid #cbd5e1; border-radius: 0.6rem; margin-top: 0.25rem; margin-bottom: 0.75rem; outline: none; background-color: #ffffff; color: #0f172a; transition: border-color 0.2s, box-shadow 0.2s; }
+        .input-field:focus { border-color: #0d9488; box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.16); }
+        .ad-space { background-color: #e2e8f0; border: 2px dashed #94a3b8; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.82rem; font-weight: 600; text-align: center; border-radius: 0.75rem; }
+        .disclaimer { font-size: 0.78rem; color: #64748b; margin-top: 1.25rem; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 0.75rem; }
+        .res-box { background-color: #f8fafc; border: 1px solid #cbd5e1; padding: 1.25rem; border-radius: 0.85rem; margin-top: 1.25rem; }
+        .ai-box { background: linear-gradient(135deg, #f0fdfa 0%, #eff6ff 100%); border: 1px solid #99f6e4; border-right: 4px solid #0d9488; padding: 0.9rem 1rem; border-radius: 0.65rem; margin-top: 1rem; font-size: 0.9rem; color: #1e293b; }
+        html[dir="ltr"] .ai-box { border-right: 1px solid #99f6e4; border-left: 4px solid #0d9488; }
+        .room-entry { border: 1px solid #e2e8f0; padding: 1rem; margin-bottom: 0.85rem; border-radius: 0.75rem; background-color: #f8fafc; position: relative; }
+        .nav-btn { transition: all 0.2s; font-weight: 600; font-size: 0.88rem; border-radius: 0.65rem; }
+        .nav-active { background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%) !important; color: #ffffff !important; box-shadow: 0 4px 10px rgba(13, 148, 136, 0.25); }
+        
+        /* Focus highlight animation when scrolling to calculator */
+        @keyframes cardPulse {
+            0% { box-shadow: 0 0 0 0 rgba(13, 148, 136, 0.45); border-color: #0d9488; }
+            70% { box-shadow: 0 0 0 10px rgba(13, 148, 136, 0); border-color: #14b8a6; }
+            100% { box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06); border-color: #e2e8f0; }
+        }
+        .section-highlight { animation: cardPulse 0.85s ease-out; }
+
+        /* Language Visibility */
+        html[dir="rtl"] .lang-en { display: none !important; }
+        html[dir="ltr"] .lang-ar { display: none !important; }
+        html[dir="ltr"] body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- Sticky Top Utility Bar -->
+    <div id="top-bar" class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur text-white py-2.5 px-4 md:px-8 flex flex-wrap justify-between items-center text-xs md:text-sm gap-2 border-b border-slate-800 shadow-sm">
+        <div class="flex items-center gap-3 md:gap-4 flex-wrap">
+            <button onclick="showSection('loan-calc')" class="font-extrabold text-teal-400 tracking-wide text-sm md:text-base">A-Calc</button>
+            <span class="text-slate-600">|</span>
+            <button onclick="showSection('about-us')" class="hover:text-teal-400 transition">
+                <span class="lang-ar">من نحن</span><span class="lang-en">About Us</span>
+            </button>
+            <button onclick="showSection('contact-us')" class="hover:text-teal-400 transition">
+                <span class="lang-ar">تواصل معنا</span><span class="lang-en">Contact Us</span>
+            </button>
+            <button onclick="showSection('privacy-policy')" class="hover:text-teal-400 transition">
+                <span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span>
+            </button>
+        </div>
+        <button onclick="toggleLanguage()" class="bg-slate-800 hover:bg-teal-600 px-3.5 py-1 rounded-full border border-slate-600 transition font-semibold text-xs">
+            <span class="lang-ar">🌐 English</span>
+            <span class="lang-en">🌐 العربية</span>
+        </button>
+    </div>
+
+    <!-- Modern FinTech Hero Header -->
+    <header class="hero-gradient text-white py-8 px-4 shadow-lg">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-3.5 py-1 rounded-full text-xs font-semibold text-teal-200 mb-3 border border-white/15">
+                <span class="lang-ar">✨ 16 أداة مجانية بدون تسجيل دخول</span>
+                <span class="lang-en">✨ 16 Free Everyday Calculators — No Login Required</span>
+            </div>
+            <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight">
+                <span class="lang-ar">بوابة <span class="text-teal-300">A-Calc</span> للحاسبات العربية الشاملة</span>
+                <span class="lang-en"><span class="text-teal-300">A-Calc</span> Comprehensive Calculators Portal</span>
+            </h1>
+            <p class="text-sm md:text-base mt-2 text-slate-200 max-w-2xl mx-auto">
+                <span class="lang-ar">حاسبات دقيقة وسريعة للقروض، الودائع البنكية، الذهب، المقاضي الخليجية، السفر، والبناء — مع نصائح المساعد الذكي</span>
+                <span class="lang-en">Fast, accurate calculators for loans, bank deposits, gold, GCC groceries, travel, and home building — powered by Smart AI insights</span>
+            </p>
+
+            <!-- Smart AI Command / Search Bar -->
+            <div class="mt-6 max-w-2xl mx-auto">
+                <div class="flex gap-2 bg-white p-1.5 rounded-xl shadow-xl">
+                    <input type="text" id="ai-command-input" class="flex-1 px-3.5 py-2.5 text-slate-800 outline-none text-sm rounded-lg"
+                        placeholder="✨ اسأل المساعد الذكي... مثال: وديعة 5000، قرض 10000، ذهب 21، مقاضي، سفر..."
+                        onkeydown="if(event.key==='Enter') runAiCommand()">
+                    <button onclick="runAiCommand()" class="bg-teal hover:bg-teal-700 text-white px-5 py-2.5 rounded-lg text-sm font-bold transition whitespace-nowrap">
+                        <span class="lang-ar">✨ تحليل ذكي</span>
+                        <span class="lang-en">✨ Smart Go</span>
+                    </button>
+                </div>
+                <div id="ai-command-feedback" class="text-xs text-teal-200 mt-2 hidden font-semibold"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Header Ad -->
+    <div class="w-full flex justify-center py-3 px-4 bg-white border-b border-slate-200">
+        <div class="ad-space w-full max-w-[728px] h-[90px]">
+            <span class="lang-ar">مساحة إعلانية لـ Google Ads (728x90)</span>
+            <span class="lang-en">Google Ads Space (728x90)</span>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="flex flex-1 flex-col lg:flex-row max-w-7xl mx-auto w-full p-4 gap-6">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="w-full lg:w-[290px] lg:shrink-0 card-elevated p-4 h-fit">
+            <div class="flex justify-between items-center mb-3 border-b border-slate-200 pb-2.5">
+                <h2 class="text-base font-extrabold text-navy">
+                    <span class="lang-ar">الحاسبات والأدوات (16)</span>
+                    <span class="lang-en">Calculators & Tools (16)</span>
+                </h2>
+                <button onclick="document.getElementById('sidebar-nav').classList.toggle('hidden')" class="lg:hidden text-xs bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg font-bold text-navy border border-slate-200">
+                    <span class="lang-ar">القائمة ☰</span><span class="lang-en">Menu ☰</span>
+                </button>
+            </div>
+            
+            <nav id="sidebar-nav" class="flex flex-col gap-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-1 mb-0.5 px-2"><span class="lang-ar">المال والبنوك</span><span class="lang-en">Finance & Banking</span></p>
+                <button data-sec="loan-calc" onclick="showSection('loan-calc')" class="nav-btn nav-active rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">1. حاسبة القروض و DBR</span><span class="lang-en">1. Loan & DBR Calculator</span>
+                </button>
+                <button data-sec="deposit-calc" onclick="showSection('deposit-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">2. حاسبة الودائع البنكية 🆕</span><span class="lang-en">2. Bank Deposit Calculator 🆕</span>
+                </button>
+                <button data-sec="early-settlement" onclick="showSection('early-settlement')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">3. السداد المبكر</span><span class="lang-en">3. Early Settlement</span>
+                </button>
+                <button data-sec="loan-topup" onclick="showSection('loan-topup')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">4. زيادة القرض (Top-Up)</span><span class="lang-en">4. Loan Top-Up</span>
+                </button>
+                <button data-sec="gold-calc" onclick="showSection('gold-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">5. حاسبة الذهب والمصنعية</span><span class="lang-en">5. Gold Buying Calculator</span>
+                </button>
+                <button data-sec="currency" onclick="showSection('currency')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">6. محول العملات المباشر</span><span class="lang-en">6. Live Currency Converter</span>
+                </button>
+
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-3 mb-0.5 px-2"><span class="lang-ar">الحياة اليومية والسفر</span><span class="lang-en">Lifestyle & Travel</span></p>
+                <button data-sec="groceries-calc" onclick="showSection('groceries-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">7. حاسبة المقاضي (الخليج)</span><span class="lang-en">7. GCC Groceries Calculator</span>
+                </button>
+                <button data-sec="trip-budget" onclick="showSection('trip-budget')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">8. ميزانية السفر وتقسيمها</span><span class="lang-en">8. Trip Budget & Splitter</span>
+                </button>
+                <button data-sec="working-days" onclick="showSection('working-days')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">9. حاسبة أيام العمل</span><span class="lang-en">9. Working Days Calculator</span>
+                </button>
+                <button data-sec="age-calc" onclick="showSection('age-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">10. حاسبة العمر الدقيقة</span><span class="lang-en">10. Detailed Age Calculator</span>
+                </button>
+
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-3 mb-0.5 px-2"><span class="lang-ar">البناء والمنزل والقياسات</span><span class="lang-en">Home, Building & Units</span></p>
+                <button data-sec="house-building" onclick="showSection('house-building')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">11. تكلفة بناء المنزل</span><span class="lang-en">11. House Building Cost</span>
+                </button>
+                <button data-sec="lighting-calc" onclick="showSection('lighting-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">12. حاسبة الإضاءة للغرف</span><span class="lang-en">12. Room Lighting Calculator</span>
+                </button>
+                <button data-sec="ac-calc" onclick="showSection('ac-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">13. حاسبة التكييف (الطن)</span><span class="lang-en">13. AC Tonnage Calculator</span>
+                </button>
+                <button data-sec="ceramic-calc" onclick="showSection('ceramic-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">14. حاسبة السيراميك والبورسلين</span><span class="lang-en">14. Ceramic/Porcelain Calc</span>
+                </button>
+                <button data-sec="paint-calc" onclick="showSection('paint-calc')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">15. حاسبة الأصباغ والنوافذ</span><span class="lang-en">15. Wall Paint Calculator</span>
+                </button>
+                <button data-sec="dimensions" onclick="showSection('dimensions')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">16. محول القياسات الشامل</span><span class="lang-en">16. Dimensions Converter</span>
+                </button>
+
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mt-3 mb-0.5 px-2"><span class="lang-ar">عن الموقع والسياسات</span><span class="lang-en">Info & Policies</span></p>
+                <button data-sec="about-us" onclick="showSection('about-us')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">ℹ️ من نحن</span><span class="lang-en">ℹ️ About Us</span>
+                </button>
+                <button data-sec="contact-us" onclick="showSection('contact-us')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">📞 تواصل معنا</span><span class="lang-en">📞 Contact Us</span>
+                </button>
+                <button data-sec="privacy-policy" onclick="showSection('privacy-policy')" class="nav-btn rtl:text-right ltr:text-left px-3 py-2.5 hover:bg-teal-50 hover:text-teal-800 bg-slate-50">
+                    <span class="lang-ar">🔒 سياسة الخصوصية</span><span class="lang-en">🔒 Privacy Policy</span>
+                </button>
+            </nav>
+
+            <!-- Sidebar Ad -->
+            <div class="mt-6 ad-space w-full h-[250px]">
+                <span class="lang-ar">مساحة إعلانية (300x250)</span>
+                <span class="lang-en">Ad Space (300x250)</span>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 flex flex-col gap-6 min-w-0">
+            <div class="card-elevated p-5 md:p-7 relative" id="main-content">
+
+                <!-- 1. LOAN CALCULATOR -->
+                <section id="loan-calc" class="calc-section">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy">
+                        <span class="lang-ar">حاسبة القروض ونسبة الاستقطاع (DBR)</span>
+                        <span class="lang-en">Loan & Debt Burden Ratio (DBR) Calculator</span>
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-5">
+                        <span class="lang-ar">احسب القسط، إجمالي الفوائد، ونسبة الاستقطاع من الراتب بمدة القرض بالأشهر</span>
+                        <span class="lang-en">Calculate installment, total interest, and Debt Burden Ratio using loan tenor in months</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مبلغ القرض (الأصل):</span><span class="lang-en">Loan Principal Amount:</span></label>
+                            <input type="number" id="l-amt" class="input-field" placeholder="10000">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">نسبة الفائدة السنوية (%):</span><span class="lang-en">Annual Interest Rate (%):</span></label>
+                            <input type="number" step="0.01" id="l-rate" class="input-field" placeholder="5.5">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مدة القرض (بالأشهر):</span><span class="lang-en">Loan Tenor (in Months):</span></label>
+                            <input type="number" id="l-months" class="input-field" placeholder="60">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">دورية السداد:</span><span class="lang-en">Payment Frequency:</span></label>
+                            <select id="l-freq" class="input-field" data-i18n-select="freq">
+                                <option value="12">شهرياً</option>
+                                <option value="4">ربع سنوي (كل 3 أشهر)</option>
+                                <option value="2">نصف سنوي (كل 6 أشهر)</option>
+                                <option value="1">سنوياً (كل 12 شهر)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الراتب الشهري (اختياري لحساب DBR):</span><span class="lang-en">Monthly Salary (Optional for DBR):</span></label>
+                            <input type="number" id="l-salary" class="input-field" placeholder="1000">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">أقساط شهرية حالية أخرى (اختياري):</span><span class="lang-en">Existing Monthly Debts (Optional):</span></label>
+                            <input type="number" id="l-existing" class="input-field" value="0">
+                        </div>
+                    </div>
+                    <button onclick="calcLoan()" class="btn">
+                        <span class="lang-ar">احسب تفاصيل القرض</span><span class="lang-en">Calculate Loan Details</span>
+                    </button>
+                    <div id="l-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: هذه الحسبة تقديرية بناءً على المعطيات. يرجى مراجعة البنك الممول للحصول على جدول السداد الفعلي ونسبة الاستقطاع المعتمدة.</span>
+                        <span class="lang-en">* Disclaimer: This is an estimation. Please refer to your financing bank for the actual repayment schedule and approved DBR.</span>
+                    </p>
+                </section>
+
+                <!-- 2. NEW: BANK DEPOSIT INTEREST CALCULATOR -->
+                <section id="deposit-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy">
+                        <span class="lang-ar">حاسبة الودائع البنكية والعائد المتوقع</span>
+                        <span class="lang-en">Bank Deposit & Interest Earned Calculator</span>
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-5">
+                        <span class="lang-ar">احسب الأرباح والفوائد المكتسبة من الودائع الثابتة أو المتراكمة مع خيار الإضافة الشهرية</span>
+                        <span class="lang-en">Calculate interest earned on fixed or recurring bank deposits with simple or compound interest</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">العملة:</span><span class="lang-en">Currency:</span></label>
+                            <select id="dep-curr" class="input-field">
+                                <option value="OMR">ريال عماني (OMR)</option>
+                                <option value="SAR">ريال سعودي (SAR)</option>
+                                <option value="AED">درهم إماراتي (AED)</option>
+                                <option value="KWD">دينار كويتي (KWD)</option>
+                                <option value="BHD">دينار بحريني (BHD)</option>
+                                <option value="QAR">ريال قطري (QAR)</option>
+                                <option value="USD">دولار أمريكي (USD)</option>
+                                <option value="EUR">يورو (EUR)</option>
+                                <option value="GBP">جنيه إسترليني (GBP)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مبلغ الوديعة الأساسي:</span><span class="lang-en">Initial Deposit Amount:</span></label>
+                            <input type="number" id="dep-amt" class="input-field" placeholder="10000">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">نسبة الفائدة / الربح السنوية (%):</span><span class="lang-en">Annual Interest / Profit Rate (%):</span></label>
+                            <input type="number" step="0.01" id="dep-rate" class="input-field" placeholder="4.75">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مدة الوديعة (بالأشهر):</span><span class="lang-en">Deposit Tenor (in Months):</span></label>
+                            <input type="number" id="dep-months" class="input-field" placeholder="12">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">طريقة احتساب الفائدة / التراكم:</span><span class="lang-en">Compounding Frequency:</span></label>
+                            <select id="dep-comp" class="input-field" data-i18n-select="depComp">
+                                <option value="simple">فائدة بسيطة (تصرف عند الاستحقاق)</option>
+                                <option value="12" selected>تراكم شهري (Monthly Compound)</option>
+                                <option value="4">تراكم ربع سنوي (Quarterly)</option>
+                                <option value="2">تراكم نصف سنوي (Semi-Annually)</option>
+                                <option value="1">تراكم سنوي (Annually)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">إيداع شهري إضافي (اختياري):</span><span class="lang-en">Optional Monthly Top-Up:</span></label>
+                            <input type="number" id="dep-monthly" class="input-field" value="0">
+                        </div>
+                    </div>
+                    <button onclick="calcDeposit()" class="btn">
+                        <span class="lang-ar">احسب عائد الوديعة البنكية</span><span class="lang-en">Calculate Deposit Return</span>
+                    </button>
+                    <div id="dep-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: العائد الفعلي يعتمد على شروط البنك وتاريخ الاستحقاق وسياسة السحب المبكر للوديعة. راجع البنك للتأكيد.</span>
+                        <span class="lang-en">* Disclaimer: Actual returns depend on bank terms, maturity rules, and early withdrawal policies. Confirm with your bank.</span>
+                    </p>
+                </section>
+
+                <!-- 3. EARLY SETTLEMENT -->
+                <section id="early-settlement" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة السداد المبكر (الجزئي والكلي)</span>
+                        <span class="lang-en">Early Loan Settlement Calculator</span>
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الرصيد المتبقي الحالي للقرض:</span><span class="lang-en">Current Outstanding Balance:</span></label>
+                            <input type="number" id="es-bal" class="input-field" placeholder="15000">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">نسبة الفائدة السنوية (%):</span><span class="lang-en">Annual Interest Rate (%):</span></label>
+                            <input type="number" step="0.01" id="es-rate" class="input-field" placeholder="5.5">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">المدة المتبقية (بالأشهر):</span><span class="lang-en">Remaining Tenor (Months):</span></label>
+                            <input type="number" id="es-rem-months" class="input-field" placeholder="48">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">المبلغ المراد سداده الآن:</span><span class="lang-en">Amount to Settle Now:</span></label>
+                            <input type="number" id="es-pay" class="input-field" placeholder="5000">
+                        </div>
+                    </div>
+                    <button onclick="calcEarlySettlement()" class="btn">
+                        <span class="lang-ar">احسب الفائدة الموفرة</span><span class="lang-en">Calculate Interest Saved</span>
+                    </button>
+                    <div id="es-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: هذه الحسبة تقريبية ولا تشمل رسوم السداد المبكر (عادةً 1% أو حسب سياسة البنك). يرجى مراجعة جهة التمويل.</span>
+                        <span class="lang-en">* Disclaimer: Estimation excludes potential early settlement fees (often 1% or per bank policy).</span>
+                    </p>
+                </section>
+
+                <!-- 4. LOAN TOP-UP -->
+                <section id="loan-topup" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة زيادة / تجديد القرض (Top-Up)</span>
+                        <span class="lang-en">Loan Top-Up Calculator</span>
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الرصيد القائم للقرض الحالي:</span><span class="lang-en">Current Outstanding Balance:</span></label>
+                            <input type="number" id="tu-bal" class="input-field" placeholder="10000">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">القسط الشهري الحالي (للمقارنة):</span><span class="lang-en">Current Monthly EMI (for comparison):</span></label>
+                            <input type="number" id="tu-old-emi" class="input-field" placeholder="250">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مبلغ التمويل الإضافي المطلوب:</span><span class="lang-en">Additional Top-Up Amount:</span></label>
+                            <input type="number" id="tu-add" class="input-field" placeholder="5000">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">نسبة الفائدة الجديدة (%):</span><span class="lang-en">New Interest Rate (%):</span></label>
+                            <input type="number" step="0.01" id="tu-rate" class="input-field" placeholder="5.25">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="text-sm font-semibold"><span class="lang-ar">المدة الإجمالية الجديدة (بالأشهر):</span><span class="lang-en">New Total Tenor (Months):</span></label>
+                            <input type="number" id="tu-months" class="input-field" placeholder="72">
+                        </div>
+                    </div>
+                    <button onclick="calcTopUp()" class="btn">
+                        <span class="lang-ar">احسب أثر زيادة القرض</span><span class="lang-en">Calculate Top-Up Impact</span>
+                    </button>
+                    <div id="tu-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: قد تختلف نسبة الفائدة أو الرسوم الإدارية حسب سياسات البنك. يرجى التواصل مع مسؤول الائتمان.</span>
+                        <span class="lang-en">* Disclaimer: Rates and processing fees vary by bank policy. Contact your credit officer for eligibility.</span>
+                    </p>
+                </section>
+
+                <!-- 5. GOLD BUYING CALCULATOR -->
+                <section id="gold-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy">
+                        <span class="lang-ar">حاسبة شراء الذهب والمصنعية</span>
+                        <span class="lang-en">Gold Buying & Making Charges Calculator</span>
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-5">
+                        <span class="lang-ar">احسب التكلفة الدقيقة للذهب مع المصنعية (يدوياً أو من القائمة الجاهزة) والضريبة</span>
+                        <span class="lang-en">Calculate exact gold purchase cost including preset or manual making charges and VAT</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">العملة:</span><span class="lang-en">Currency:</span></label>
+                            <select id="gold-curr" class="input-field" onchange="updateGoldDefaults()">
+                                <option value="OMR">ريال عماني (OMR)</option>
+                                <option value="SAR">ريال سعودي (SAR)</option>
+                                <option value="AED">درهم إماراتي (AED)</option>
+                                <option value="KWD">دينار كويتي (KWD)</option>
+                                <option value="BHD">دينار بحريني (BHD)</option>
+                                <option value="QAR">ريال قطري (QAR)</option>
+                                <option value="USD">دولار أمريكي (USD)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">العيار:</span><span class="lang-en">Gold Karat:</span></label>
+                            <select id="gold-karat" class="input-field" onchange="updateGoldDefaults()">
+                                <option value="24">عيار 24 (24K - 99.9%)</option>
+                                <option value="22">عيار 22 (22K - 91.6%)</option>
+                                <option value="21" selected>عيار 21 (21K - 87.5%)</option>
+                                <option value="18">عيار 18 (18K - 75.0%)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الوزن (بالجرام):</span><span class="lang-en">Weight (in Grams):</span></label>
+                            <input type="number" step="0.01" id="gold-grams" class="input-field" placeholder="10">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">سعر الجرام الخام (يمكنك تعديله حسب سعر اليوم):</span><span class="lang-en">Raw Gold Price per Gram (Editable):</span></label>
+                            <input type="number" step="0.01" id="gold-price" class="input-field">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">نوع المصنعية (قائمة جاهزة أو إدخال يدوي):</span><span class="lang-en">Making Charge Type (Preset or Manual):</span></label>
+                            <select id="gold-making-preset" class="input-field" onchange="applyMakingPreset()" data-i18n-select="goldPreset">
+                                <option value="manual">إدخال يدوي للمصنعية</option>
+                                <option value="bullion">سبائك / ليرات ذهبية (مصنعية منخفضة جداً)</option>
+                                <option value="simple">سلاسل / أساور سادة (مصنعية خفيفة)</option>
+                                <option value="standard" selected>خواتم / أطقم يومية (مصنعية متوسطة)</option>
+                                <option value="traditional">ذهب تقليدي / بحريني / عماني (مصنعية عالية)</option>
+                                <option value="designer">ماركات عالمية / تصميم فاخر (مصنعية مرتفعة جداً)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">قيمة المصنعية لكل جرام:</span><span class="lang-en">Making Charge per Gram:</span></label>
+                            <input type="number" step="0.01" id="gold-making-val" class="input-field">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="text-sm font-semibold"><span class="lang-ar">ضريبة القيمة المضافة VAT (%) — (ضع 0 للسبائك أو المعفى):</span><span class="lang-en">VAT (%) — (Enter 0 if exempt):</span></label>
+                            <input type="number" step="0.1" id="gold-vat" class="input-field" value="5">
+                        </div>
+                    </div>
+                    <button onclick="calcGold()" class="btn">
+                        <span class="lang-ar">احسب إجمالي سعر الذهب</span><span class="lang-en">Calculate Total Gold Price</span>
+                    </button>
+                    <div id="gold-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: أسعار الذهب تتغير لحظياً، وتختلف المصنعية من محل لآخر. تأكد من تحديث سعر الجرام اليومي قبل الشراء.</span>
+                        <span class="lang-en">* Disclaimer: Gold prices fluctuate constantly and making charges vary by jeweler. Verify today's market rate before buying.</span>
+                    </p>
+                </section>
+
+                <!-- 6. CURRENCY CONVERTER -->
+                <section id="currency" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">محول العملات المباشر</span>
+                        <span class="lang-en">Live Currency Converter</span>
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-11 gap-3 items-end">
+                        <div class="md:col-span-3">
+                            <label class="text-sm font-semibold"><span class="lang-ar">المبلغ:</span><span class="lang-en">Amount:</span></label>
+                            <input type="number" id="curr-amt" class="input-field" value="100">
+                        </div>
+                        <div class="md:col-span-3">
+                            <label class="text-sm font-semibold"><span class="lang-ar">من:</span><span class="lang-en">From:</span></label>
+                            <select id="curr-from" class="input-field">
+                                <option value="OMR">ريال عماني (OMR)</option>
+                                <option value="SAR">ريال سعودي (SAR)</option>
+                                <option value="AED">درهم إماراتي (AED)</option>
+                                <option value="KWD">دينار كويتي (KWD)</option>
+                                <option value="BHD">دينار بحريني (BHD)</option>
+                                <option value="QAR">ريال قطري (QAR)</option>
+                                <option value="USD">دولار أمريكي (USD)</option>
+                                <option value="EUR">يورو (EUR)</option>
+                                <option value="GBP">جنيه إسترليني (GBP)</option>
+                                <option value="EGP">جنيه مصري (EGP)</option>
+                                <option value="JOD">دينار أردني (JOD)</option>
+                                <option value="INR">روبية هندية (INR)</option>
+                                <option value="PKR">روبية باكستانية (PKR)</option>
+                                <option value="PHP">بيزو فلبيني (PHP)</option>
+                                <option value="TRY">ليرة تركية (TRY)</option>
+                                <option value="CHF">فرنك سويسري (CHF)</option>
+                                <option value="CAD">دولار كندي (CAD)</option>
+                                <option value="AUD">دولار أسترالي (AUD)</option>
+                                <option value="JPY">ين ياباني (JPY)</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-2 flex justify-center mb-3">
+                            <button onclick="swapCurrencies()" class="btn-navy w-full py-2.5" title="Swap">⇄</button>
+                        </div>
+                        <div class="md:col-span-3">
+                            <label class="text-sm font-semibold"><span class="lang-ar">إلى:</span><span class="lang-en">To:</span></label>
+                            <select id="curr-to" class="input-field">
+                                <option value="USD">دولار أمريكي (USD)</option>
+                                <option value="OMR">ريال عماني (OMR)</option>
+                                <option value="SAR">ريال سعودي (SAR)</option>
+                                <option value="AED">درهم إماراتي (AED)</option>
+                                <option value="KWD">دينار كويتي (KWD)</option>
+                                <option value="BHD">دينار بحريني (BHD)</option>
+                                <option value="QAR">ريال قطري (QAR)</option>
+                                <option value="EUR">يورو (EUR)</option>
+                                <option value="GBP">جنيه إسترليني (GBP)</option>
+                                <option value="EGP">جنيه مصري (EGP)</option>
+                                <option value="JOD">دينار أردني (JOD)</option>
+                                <option value="INR">روبية هندية (INR)</option>
+                                <option value="PKR">روبية باكستانية (PKR)</option>
+                                <option value="PHP">بيزو فلبيني (PHP)</option>
+                                <option value="TRY">ليرة تركية (TRY)</option>
+                                <option value="CHF">فرنك سويسري (CHF)</option>
+                                <option value="CAD">دولار كندي (CAD)</option>
+                                <option value="AUD">دولار أسترالي (AUD)</option>
+                                <option value="JPY">ين ياباني (JPY)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button onclick="calcCurrency()" class="btn">
+                        <span class="lang-ar">تحويل مباشر</span><span class="lang-en">Convert Now</span>
+                    </button>
+                    <div id="curr-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: يتم تحديث أسعار الصرف تلقائياً من مزود مجاني، وقد يختلف سعر الصرف الفعلي في البنوك ومكاتب الصرافة.</span>
+                        <span class="lang-en">* Disclaimer: Live rates are fetched automatically; actual bank or exchange house margins may vary.</span>
+                    </p>
+                </section>
+
+                <!-- 7. GCC GROCERIES CALCULATOR -->
+                <section id="groceries-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy">
+                        <span class="lang-ar">حاسبة المقاضي والراشن (بأسعار الخليج التقديرية)</span>
+                        <span class="lang-en">GCC Groceries & Shopping List Calculator</span>
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-4">
+                        <span class="lang-ar">ابحث واختر المنتجات لإضافتها لقائمة مشترياتك وحساب الإجمالي فوراً</span>
+                        <span class="lang-en">Search and select items to build your grocery list with estimated GCC pricing</span>
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+                        <div>
+                            <label class="text-xs font-bold"><span class="lang-ar">العملة الخليجية:</span><span class="lang-en">GCC Currency:</span></label>
+                            <select id="groc-curr" class="input-field" onchange="renderGroceryCatalog(); renderGroceryCart();">
+                                <option value="OMR">ريال عماني (OMR)</option>
+                                <option value="SAR">ريال سعودي (SAR)</option>
+                                <option value="AED">درهم إماراتي (AED)</option>
+                                <option value="KWD">دينار كويتي (KWD)</option>
+                                <option value="BHD">دينار بحريني (BHD)</option>
+                                <option value="QAR">ريال قطري (QAR)</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="text-xs font-bold"><span class="lang-ar">ابحث عن منتج (أرز، دجاج، حليب، زيت...):</span><span class="lang-en">Search Groceries (Rice, Chicken, Milk, Oil...):</span></label>
+                            <input type="text" id="groc-search" class="input-field" oninput="renderGroceryCatalog()" placeholder="🔍 ...">
+                        </div>
+                    </div>
+
+                    <div id="groc-catalog" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-64 overflow-y-auto p-2 bg-slate-50 border rounded-xl mb-4"></div>
+
+                    <div class="bg-blue-50/70 border border-blue-200 p-3.5 rounded-xl mb-4">
+                        <p class="text-xs font-bold text-navy mb-2">
+                            <span class="lang-ar">+ إضافة منتج غير موجود في القائمة:</span>
+                            <span class="lang-en">+ Add a Custom Item:</span>
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-2">
+                            <input type="text" id="groc-custom-name" class="input-field mb-0 sm:col-span-2" placeholder="اسم المنتج / Item Name">
+                            <input type="number" step="0.05" id="groc-custom-price" class="input-field mb-0" placeholder="السعر / Price">
+                            <button onclick="addCustomGrocery()" class="btn-navy py-2">
+                                <span class="lang-ar">إضافة للقائمة</span><span class="lang-en">Add Item</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="res-box">
+                        <div class="flex justify-between items-center border-b pb-2 mb-3">
+                            <h3 class="font-bold text-lg text-navy">
+                                <span class="lang-ar">🛒 قائمة مشترياتك</span>
+                                <span class="lang-en">🛒 Your Shopping List</span>
+                            </h3>
+                            <button onclick="clearGroceryCart()" class="text-xs text-red-600 hover:underline font-bold">
+                                <span class="lang-ar">مسح القائمة</span><span class="lang-en">Clear List</span>
+                            </button>
+                        </div>
+                        <div id="groc-cart-items" class="space-y-2 text-sm"></div>
+                        <div id="groc-cart-total" class="mt-4 pt-3 border-t"></div>
+                    </div>
+
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: الأسعار المعروضة هي متوسط أسعار تقديرية في أسواق الخليج وتختلف حسب العلامة التجارية والهايبرماركت والعروض.</span>
+                        <span class="lang-en">* Disclaimer: Prices are estimated GCC averages and vary by brand, supermarket, and promotions.</span>
+                    </p>
+                </section>
+
+                <!-- 8. TRIP BUDGET & SPLITTER -->
+                <section id="trip-budget" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy">
+                        <span class="lang-ar">حاسبة ميزانية السفر وتقسيم التكلفة</span>
+                        <span class="lang-en">Trip Budget & Traveler Cost Splitter</span>
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-5">
+                        <span class="lang-ar">خطط لميزانية رحلتك بدقة وقسّم التكلفة تلقائياً على عدد المسافرين</span>
+                        <span class="lang-en">Plan your trip budget accurately and split the total cost across travelers</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الوجهة / اسم الرحلة (اختياري):</span><span class="lang-en">Destination / Trip Name (Optional):</span></label>
+                            <input type="text" id="tr-name" class="input-field" placeholder="صلالة / دبي / أوروبا">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">العملة:</span><span class="lang-en">Currency:</span></label>
+                            <select id="tr-curr" class="input-field">
+                                <option value="OMR">OMR</option><option value="SAR">SAR</option><option value="AED">AED</option>
+                                <option value="KWD">KWD</option><option value="BHD">BHD</option><option value="QAR">QAR</option>
+                                <option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">عدد المسافرين:</span><span class="lang-en">Number of Travelers:</span></label>
+                            <input type="number" id="tr-people" class="input-field" value="2" min="1">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">عدد أيام الرحلة:</span><span class="lang-en">Trip Duration (Days):</span></label>
+                            <input type="number" id="tr-days" class="input-field" value="5" min="1">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">إجمالي تذاكر الطيران / المواصلات:</span><span class="lang-en">Total Flights & Transport:</span></label>
+                            <input type="number" id="tr-flights" class="input-field" value="0">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">تكلفة السكن / الفندق (لليلة الواحدة):</span><span class="lang-en">Accommodation Cost (per Night):</span></label>
+                            <input type="number" id="tr-hotel" class="input-field" value="0">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الطعام والمقاهي (اليومي للجميع):</span><span class="lang-en">Daily Food & Dining (Total/Day):</span></label>
+                            <input type="number" id="tr-food" class="input-field" value="0">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">الأنشطة والجولات السياحية (إجمالي):</span><span class="lang-en">Activities & Tours (Total):</span></label>
+                            <input type="number" id="tr-act" class="input-field" value="0">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">التسوق ومصاريف أخرى (إجمالي):</span><span class="lang-en">Shopping & Misc (Total):</span></label>
+                            <input type="number" id="tr-shop" class="input-field" value="0">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">نسبة احتياطي للطوارئ (%):</span><span class="lang-en">Emergency Buffer (%):</span></label>
+                            <input type="number" id="tr-buffer" class="input-field" value="10">
+                        </div>
+                    </div>
+                    <button onclick="calcTripBudget()" class="btn">
+                        <span class="lang-ar">احسب ميزانية الرحلة ونصيب الفرد</span><span class="lang-en">Calculate Trip Budget & Split</span>
+                    </button>
+                    <div id="tr-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: هذه الميزانية تقديرية للتخطيط المالي للرحلة وقد تتغير الأسعار حسب الموسم وتغيرات سعر الصرف.</span>
+                        <span class="lang-en">* Disclaimer: Estimated budget for planning purposes; actual costs vary by season and exchange rates.</span>
+                    </p>
+                </section>
+
+                <!-- 9. WORKING DAYS -->
+                <section id="working-days" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة أيام العمل الفعلية</span>
+                        <span class="lang-en">Actual Working Days Calculator</span>
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">تاريخ البداية:</span><span class="lang-en">Start Date:</span></label>
+                            <input type="date" id="wd-start" class="input-field">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">تاريخ النهاية:</span><span class="lang-en">End Date:</span></label>
+                            <input type="date" id="wd-end" class="input-field">
+                        </div>
+                    </div>
+                    <label class="block mt-2 mb-2 text-sm font-bold">
+                        <span class="lang-ar">حدد أيام الإجازة الأسبوعية (المستبعدة):</span>
+                        <span class="lang-en">Select Weekend Days (Excluded):</span>
+                    </label>
+                    <div class="flex flex-wrap gap-3 mb-4 bg-slate-50 p-3 rounded-xl border">
+                        <label class="cursor-pointer"><input type="checkbox" value="0" class="wd-weekend"> <span class="lang-ar">الأحد</span><span class="lang-en">Sun</span></label>
+                        <label class="cursor-pointer"><input type="checkbox" value="1" class="wd-weekend"> <span class="lang-ar">الإثنين</span><span class="lang-en">Mon</span></label>
+                        <label class="cursor-pointer"><input type="checkbox" value="2" class="wd-weekend"> <span class="lang-ar">الثلاثاء</span><span class="lang-en">Tue</span></label>
+                        <label class="cursor-pointer"><input type="checkbox" value="3" class="wd-weekend"> <span class="lang-ar">الأربعاء</span><span class="lang-en">Wed</span></label>
+                        <label class="cursor-pointer"><input type="checkbox" value="4" class="wd-weekend"> <span class="lang-ar">الخميس</span><span class="lang-en">Thu</span></label>
+                        <label class="cursor-pointer"><input type="checkbox" value="5" class="wd-weekend" checked> <span class="lang-ar">الجمعة</span><span class="lang-en">Fri</span></label>
+                        <label class="cursor-pointer"><input type="checkbox" value="6" class="wd-weekend" checked> <span class="lang-ar">السبت</span><span class="lang-en">Sat</span></label>
+                    </div>
+                    <button onclick="calcWorkingDays()" class="btn">
+                        <span class="lang-ar">احسب أيام العمل</span><span class="lang-en">Calculate Working Days</span>
+                    </button>
+                    <div id="wd-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: هذه الحسبة لا تشمل الإجازات الرسمية والأعياد الوطنية.</span>
+                        <span class="lang-en">* Disclaimer: This calculation excludes public and national holidays.</span>
+                    </p>
+                </section>
+
+                <!-- 10. AGE CALCULATOR -->
+                <section id="age-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة العمر الدقيقة</span>
+                        <span class="lang-en">Detailed Age Calculator</span>
+                    </h2>
+                    <div>
+                        <label class="text-sm font-semibold"><span class="lang-ar">تاريخ الميلاد:</span><span class="lang-en">Date of Birth:</span></label>
+                        <input type="date" id="age-dob" class="input-field">
+                    </div>
+                    <button onclick="calcAge()" class="btn">
+                        <span class="lang-ar">احسب العمر بالتفصيل</span><span class="lang-en">Calculate Detailed Age</span>
+                    </button>
+                    <div id="age-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: يتم الحساب بناءً على التقويم الميلادي وتاريخ جهازك الحالي.</span>
+                        <span class="lang-en">* Disclaimer: Calculated using the Gregorian calendar and your current device date.</span>
+                    </p>
+                </section>
+
+                <!-- 11. HOUSE BUILDING -->
+                <section id="house-building" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة تكلفة بناء المنزل</span>
+                        <span class="lang-en">House Building Cost Estimator</span>
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مساحة البناء (متر مربع):</span><span class="lang-en">Building Area (sqm):</span></label>
+                            <input type="number" id="hb-area" class="input-field" placeholder="300">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">مستوى التشطيب (تقديري):</span><span class="lang-en">Finish Level (Preset):</span></label>
+                            <select id="hb-level" class="input-field" onchange="applyBuildingPreset()" data-i18n-select="buildLevel">
+                                <option value="custom">إدخال سعر المتر يدوياً</option>
+                                <option value="95">هيكل فقط (~95 / متر)</option>
+                                <option value="140" selected>تشطيب عادي (~140 / متر)</option>
+                                <option value="175">تشطيب ديلوكس (~175 / متر)</option>
+                                <option value="220">سوبر ديلوكس (~220 / متر)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">تكلفة المتر المربع:</span><span class="lang-en">Cost per sqm:</span></label>
+                            <input type="number" id="hb-cost" class="input-field" value="140">
+                        </div>
+                    </div>
+                    <button onclick="calcHouseBuilding()" class="btn">
+                        <span class="lang-ar">احسب التكلفة التقديرية</span><span class="lang-en">Calculate Building Cost</span>
+                    </button>
+                    <div id="hb-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: تكلفة البناء تختلف حسب جودة المواد، الخرائط، والمنطقة. يُنصح بالحصول على عروض أسعار من مقاولين معتمدين.</span>
+                        <span class="lang-en">* Disclaimer: Construction costs depend on materials, design, and location. Obtain formal quotes from licensed contractors.</span>
+                    </p>
+                </section>
+
+                <!-- 12. LIGHTING -->
+                <section id="lighting-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة الإضاءة للغرف (لومن / واط LED)</span>
+                        <span class="lang-en">Room Lighting Calculator (Lumens & LED Watts)</span>
+                    </h2>
+                    <div id="light-rooms"></div>
+                    <button onclick="addRoom('light')" class="btn-navy mb-2">
+                        <span class="lang-ar">+ إضافة غرفة أخرى</span><span class="lang-en">+ Add Another Room</span>
+                    </button>
+                    <button onclick="calcRooms('light')" class="btn">
+                        <span class="lang-ar">احسب إجمالي الإضاءة</span><span class="lang-en">Calculate Total Lighting</span>
+                    </button>
+                    <div id="light-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: متطلبات الإضاءة تتأثر بلون الجدران وارتفاع السقف. هذه أرقام استرشادية قياسية.</span>
+                        <span class="lang-en">* Disclaimer: Lighting depends on wall color and ceiling height. These are standard guidelines.</span>
+                    </p>
+                </section>
+
+                <!-- 13. AC TONNAGE -->
+                <section id="ac-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة التكييف (الطن و BTU)</span>
+                        <span class="lang-en">AC Tonnage & BTU Calculator</span>
+                    </h2>
+                    <div id="ac-rooms"></div>
+                    <button onclick="addRoom('ac')" class="btn-navy mb-2">
+                        <span class="lang-ar">+ إضافة غرفة أخرى</span><span class="lang-en">+ Add Another Room</span>
+                    </button>
+                    <button onclick="calcRooms('ac')" class="btn">
+                        <span class="lang-ar">احسب إجمالي التكييف</span><span class="lang-en">Calculate Total AC</span>
+                    </button>
+                    <div id="ac-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: سعة التكييف تتأثر بالعزل الحراري وحجم النوافذ واتجاه الشمس. يُفضل استشارة فني تكييف مختص.</span>
+                        <span class="lang-en">* Disclaimer: AC capacity depends on insulation, window size, and sun exposure. Consult an HVAC specialist.</span>
+                    </p>
+                </section>
+
+                <!-- 14. CERAMIC / PORCELAIN -->
+                <section id="ceramic-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة السيراميك والبورسلين للأرضيات</span>
+                        <span class="lang-en">Floor Ceramic & Porcelain Calculator</span>
+                    </h2>
+                    <div id="cer-rooms"></div>
+                    <button onclick="addRoom('cer')" class="btn-navy mb-2">
+                        <span class="lang-ar">+ إضافة غرفة / مساحة</span><span class="lang-en">+ Add Area</span>
+                    </button>
+                    <button onclick="calcRooms('cer')" class="btn">
+                        <span class="lang-ar">احسب إجمالي السيراميك (شامل 10% هدر)</span><span class="lang-en">Calculate Ceramic (incl. 10% waste)</span>
+                    </button>
+                    <div id="cer-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: الكمية تشمل 10% احتياطي للقص والهدر. راجع المقاول للتأكد من الكمية النهائية.</span>
+                        <span class="lang-en">* Disclaimer: Includes 10% cutting waste allowance. Confirm final quantity with your installer.</span>
+                    </p>
+                </section>
+
+                <!-- 15. PAINT CALCULATOR -->
+                <section id="paint-calc" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy">
+                        <span class="lang-ar">حاسبة الأصباغ للجدران (مع خصم النوافذ)</span>
+                        <span class="lang-en">Wall Paint Calculator (with Window Deduction)</span>
+                    </h2>
+                    <div id="paint-rooms"></div>
+                    <button onclick="addPaintRoom()" class="btn-navy mb-2">
+                        <span class="lang-ar">+ إضافة غرفة أخرى</span><span class="lang-en">+ Add Another Room</span>
+                    </button>
+                    <button onclick="calcPaint()" class="btn">
+                        <span class="lang-ar">احسب اللترات المطلوبة للصبغ</span><span class="lang-en">Calculate Paint Liters</span>
+                    </button>
+                    <div id="paint-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: كمية الصبغ تعتمد على نوع الطلاء وامتصاص الجدار وعدد الأوجه (الحسبة تفترض وجهين).</span>
+                        <span class="lang-en">* Disclaimer: Paint coverage varies by brand and wall surface. Calculation assumes 2 coats.</span>
+                    </p>
+                </section>
+
+                <!-- 16. DIMENSIONS CONVERTER -->
+                <section id="dimensions" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy">
+                        <span class="lang-ar">محول القياسات والأطوال الشامل</span>
+                        <span class="lang-en">Comprehensive Dimensions Converter</span>
+                    </h2>
+                    <p class="text-xs text-slate-500 mb-5">
+                        <span class="lang-ar">يدعم القياسات الدقيقة جداً (ميكرومتر، مليمتر) حتى المسافات الكبيرة (كيلومتر، ميل، ميل بحري)</span>
+                        <span class="lang-en">Supports micro-scale (micrometer, mm) up to macro-scale distances (km, mile, nautical mile)</span>
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">القيمة:</span><span class="lang-en">Value:</span></label>
+                            <input type="number" step="any" id="dim-val" class="input-field" value="1">
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">من وحدة:</span><span class="lang-en">From Unit:</span></label>
+                            <select id="dim-from" class="input-field" data-i18n-select="dimUnits">
+                                <option value="um">ميكرومتر (µm)</option>
+                                <option value="mm">مليمتر (mm)</option>
+                                <option value="cm">سنتيمتر (cm)</option>
+                                <option value="m" selected>متر (m)</option>
+                                <option value="km">كيلومتر (km)</option>
+                                <option value="in">بوصة / إنش (in)</option>
+                                <option value="ft">قدم (ft)</option>
+                                <option value="yd">ياردة (yd)</option>
+                                <option value="mi">ميل (mi)</option>
+                                <option value="nmi">ميل بحري (nmi)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-sm font-semibold"><span class="lang-ar">إلى وحدة:</span><span class="lang-en">To Unit:</span></label>
+                            <select id="dim-to" class="input-field" data-i18n-select="dimUnits">
+                                <option value="um">ميكرومتر (µm)</option>
+                                <option value="mm">مليمتر (mm)</option>
+                                <option value="cm">سنتيمتر (cm)</option>
+                                <option value="m">متر (m)</option>
+                                <option value="km">كيلومتر (km)</option>
+                                <option value="in">بوصة / إنش (in)</option>
+                                <option value="ft" selected>قدم (ft)</option>
+                                <option value="yd">ياردة (yd)</option>
+                                <option value="mi">ميل (mi)</option>
+                                <option value="nmi">ميل بحري (nmi)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button onclick="calcDimensions()" class="btn">
+                        <span class="lang-ar">تحويل القياس</span><span class="lang-en">Convert Dimension</span>
+                    </button>
+                    <div id="dim-res" class="res-box hidden"></div>
+                    <p class="disclaimer">
+                        <span class="lang-ar">* تنويه: التحويلات تعتمد على المعايير الدولية القياسية (SI & Imperial).</span>
+                        <span class="lang-en">* Disclaimer: Conversions follow standard international (SI & Imperial) definitions.</span>
+                    </p>
+                </section>
+
+                <!-- ABOUT US -->
+                <section id="about-us" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy border-b-2 border-teal-500 pb-2">
+                        <span class="lang-ar">من نحن — عن موقع A-Calc</span>
+                        <span class="lang-en">About Us — A-Calc Portal</span>
+                    </h2>
+                    <div class="lang-ar space-y-4 text-slate-700 leading-relaxed">
+                        <p class="text-base font-semibold text-navy">
+                            مرحباً بكم في <strong>A-Calc</strong> — منصتكم العربية الشاملة للحاسبات اليومية السهلة والدقيقة.
+                        </p>
+                        <p>
+                            انطلقت فكرة هذا الموقع لتزويد المستخدم العربي بمجموعة متكاملة من الحاسبات العملية سهلة الاستخدام للحياة اليومية، بدون تعقيد وبدون الحاجة لتسجيل دخول. سواء كنت تخطط للحصول على تمويل أو استثمار وديعة بنكية، أو ترغب في شراء الذهب وحساب المصنعية، أو تجهيز ميزانية السفر والمقاضي الشهرية، أو بناء منزلك وحساب التكييف والإضاءة والأصباغ — ستجد الأداة المناسبة هنا في ثوانٍ.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                            <div class="bg-slate-50 p-4 rounded-xl border">
+                                <h3 class="font-bold text-teal mb-1">🎯 سهولة وسرعة</h3>
+                                <p class="text-sm">واجهات عربية واضحة تعمل بسلاسة على الهواتف والأجهزة اللوحية والحواسيب.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border">
+                                <h3 class="font-bold text-teal mb-1">✨ تحليل ذكي</h3>
+                                <p class="text-sm">نصائح وملاحظات ذكية فورية مع كل نتيجة لمساعدتك في اتخاذ قرارات أفضل.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border">
+                                <h3 class="font-bold text-teal mb-1">🔒 خصوصية كاملة</h3>
+                                <p class="text-sm">جميع العمليات الحسابية تتم مباشرة على جهازك دون تخزين بياناتك الشخصية.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lang-en space-y-4 text-slate-700 leading-relaxed">
+                        <p class="text-base font-semibold text-navy">
+                            Welcome to <strong>A-Calc</strong> — your user-friendly portal for everyday calculators.
+                        </p>
+                        <p>
+                            The idea behind A-Calc is to provide Arabic users (alongside full English support) with simple, fast, and reliable calculators for everyday life—with zero login required. Whether you are evaluating loans, bank deposits, gold with making charges, GCC groceries, trip budgets, or home construction, lighting, AC, and paint—everything is accessible in one place.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                            <div class="bg-slate-50 p-4 rounded-xl border">
+                                <h3 class="font-bold text-teal mb-1">🎯 Simple & Fast</h3>
+                                <p class="text-sm">Clean, mobile-friendly interfaces designed for quick everyday calculations.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border">
+                                <h3 class="font-bold text-teal mb-1">✨ Smart Insights</h3>
+                                <p class="text-sm">Built-in contextual tips accompany every calculation to guide better decisions.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border">
+                                <h3 class="font-bold text-teal mb-1">🔒 Privacy First</h3>
+                                <p class="text-sm">All calculations run directly in your browser without storing personal data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONTACT US -->
+                <section id="contact-us" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-4 text-navy border-b-2 border-teal-500 pb-2">
+                        <span class="lang-ar">تواصل معنا</span>
+                        <span class="lang-en">Contact Us</span>
+                    </h2>
+                    <p class="text-sm text-slate-600 mb-6">
+                        <span class="lang-ar">نسعد بتواصلكم واقتراحاتكم لإضافة حاسبات جديدة أو تحسين الأدوات الحالية.</span>
+                        <span class="lang-en">We welcome your feedback, inquiries, and suggestions for new calculators.</span>
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                        <a href="mailto:info@a-calc.com" class="flex items-center gap-4 p-4 bg-slate-50 hover:bg-teal-50 border rounded-xl transition">
+                            <div class="text-3xl">📧</div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-bold"><span class="lang-ar">البريد الإلكتروني</span><span class="lang-en">Email Address</span></p>
+                                <p class="text-lg font-bold text-navy" dir="ltr">info@a-calc.com</p>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/96895511577" target="_blank" rel="noopener" class="flex items-center gap-4 p-4 bg-green-50 hover:bg-green-100 border border-green-200 rounded-xl transition">
+                            <div class="text-3xl">💬</div>
+                            <div>
+                                <p class="text-xs text-green-700 font-bold"><span class="lang-ar">الهاتف / واتساب</span><span class="lang-en">Mobile / WhatsApp</span></p>
+                                <p class="text-lg font-bold text-green-900" dir="ltr">95511577 (+968)</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="bg-slate-50 p-5 rounded-xl border">
+                        <h3 class="font-bold text-navy mb-3">
+                            <span class="lang-ar">أرسل رسالة سريعة</span>
+                            <span class="lang-en">Send a Quick Message</span>
+                        </h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div>
+                                <label class="text-xs font-bold"><span class="lang-ar">الاسم:</span><span class="lang-en">Your Name:</span></label>
+                                <input type="text" id="ct-name" class="input-field">
+                            </div>
+                            <div>
+                                <label class="text-xs font-bold"><span class="lang-ar">الموضوع:</span><span class="lang-en">Subject:</span></label>
+                                <input type="text" id="ct-subject" class="input-field">
+                            </div>
+                        </div>
+                        <label class="text-xs font-bold"><span class="lang-ar">رسالتك:</span><span class="lang-en">Message:</span></label>
+                        <textarea id="ct-msg" rows="3" class="input-field"></textarea>
+                        <div class="flex flex-wrap gap-3">
+                            <button onclick="sendContact('whatsapp')" class="btn-share flex-1">
+                                <span class="lang-ar">إرسال عبر واتساب 💬</span><span class="lang-en">Send via WhatsApp 💬</span>
+                            </button>
+                            <button onclick="sendContact('email')" class="btn-navy flex-1 py-2.5">
+                                <span class="lang-ar">إرسال عبر البريد الإلكتروني 📧</span><span class="lang-en">Send via Email 📧</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- NEW: GOOGLE ADSENSE-COMPLIANT PRIVACY POLICY -->
+                <section id="privacy-policy" class="calc-section hidden">
+                    <h2 class="text-xl md:text-2xl font-extrabold mb-1 text-navy border-b-2 border-teal-500 pb-2">
+                        <span class="lang-ar">سياسة الخصوصية — Privacy Policy</span>
+                        <span class="lang-en">Privacy Policy — A-Calc</span>
+                    </h2>
+                    <p class="text-xs text-slate-400 mb-5">
+                        <span class="lang-ar">آخر تحديث: نوفمبر 2026</span>
+                        <span class="lang-en">Last Updated: November 2026</span>
+                    </p>
+
+                    <div class="lang-ar space-y-4 text-sm text-slate-700 leading-relaxed">
+                        <p>في موقع <strong>A-Calc (a-calc.com)</strong>، نولي خصوصية زوارنا أهمية قصوى. توضح وثيقة سياسة الخصوصية هذه أنواع المعلومات التي يتم التعامل معها عند استخدامك لموقعنا وكيفية حمايتها.</p>
+                        
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">1. عدم جمع البيانات الشخصية والحسابات المحلية</h3>
+                            <p>لا يتطلب موقع A-Calc تسجيل دخول أو إنشاء حساب. جميع الأرقام والمدخلات التي تضعها في الحاسبات (مثل القروض، الودائع، الرواتب، أو الميزانيات) تتم معالجتها محلياً داخل متصفحك فقط ولا يتم حفظها أو إرسالها إلى خوادمنا.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">2. إعلانات Google AdSense وملفات تعريف الارتباط (Cookies)</h3>
+                            <p>يستخدم موقعنا خدمة <strong>Google AdSense</strong> لعرض الإعلانات. تستخدم شركة Google، بصفتها مورداً خارجياً، ملفات تعريف الارتباط (مثل ملف تعريف ارتباط DoubleClick / DART) لعرض إعلانات للمستخدمين بناءً على زياراتهم لهذا الموقع أو مواقع أخرى على الإنترنت.</p>
+                            <ul class="list-disc pr-5 mt-2 space-y-1">
+                                <li>يمكن للمستخدمين تعطيل استخدام ملفات تعريف الارتباط للإعلانات المخصصة عبر زيارة <a href="https://adssettings.google.com/" target="_blank" rel="noopener" class="text-teal font-semibold underline">إعدادات إعلانات Google</a>.</li>
+                                <li>يمكنك أيضاً تعطيل ملفات تعريف الارتباط لشبكات الإعلانات الخارجية عبر زيارة <a href="https://www.aboutads.info/" target="_blank" rel="noopener" class="text-teal font-semibold underline">www.aboutads.info</a>.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">3. ملفات السجل (Log Files) والخدمات الخارجية</h3>
+                            <p>مثل معظم المواقع الإلكترونية، قد يقوم خادم الاستضافة بتسجيل بيانات فنية قياسية غير محددة للهوية (مثل نوع المتصفح، عنوان IP، والصفحات المُزارة) لأغراض الأمان وتحسين الأداء. كما يستخدم محول العملات واجهة برمجية خارجية مجانية لجلب أسعار الصرف اللحظية دون إرسال أي بيانات شخصية.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">4. خصوصية الأطفال</h3>
+                            <p>موقعنا موجه للجمهور العام ولا نقوم عن قصد بجمع أي معلومات تعريف شخصية من الأطفال دون سن 13 عاماً.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">5. الموافقة والتواصل</h3>
+                            <p>باستخدامك لموقع A-Calc، فإنك توافق على سياسة الخصوصية هذه. لأي استفسارات تتعلق بالخصوصية، يرجى التواصل معنا عبر البريد الإلكتروني <a href="mailto:info@a-calc.com" class="text-teal font-semibold underline">info@a-calc.com</a> أو عبر الهاتف/واتساب <span dir="ltr" class="font-semibold">95511577 (+968)</span>.</p>
+                        </div>
+                    </div>
+
+                    <div class="lang-en space-y-4 text-sm text-slate-700 leading-relaxed">
+                        <p>At <strong>A-Calc (a-calc.com)</strong>, the privacy of our visitors is a top priority. This Privacy Policy explains how information is handled when you use our calculators and website.</p>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">1. Local Browser Processing & No User Accounts</h3>
+                            <p>A-Calc does not require registration or login. All numbers you enter into our calculators (such as loan amounts, deposits, salaries, or budgets) are processed locally inside your web browser and are never stored on or transmitted to our servers.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">2. Google AdSense & Advertising Cookies</h3>
+                            <p>We use <strong>Google AdSense</strong> to serve advertisements. Third-party vendors, including Google, use cookies (such as the DoubleClick/DART cookie) to serve ads based on a user's prior visits to this website or other websites across the internet.</p>
+                            <ul class="list-disc pl-5 mt-2 space-y-1">
+                                <li>You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener" class="text-teal font-semibold underline">Google Ads Settings</a>.</li>
+                                <li>You can also opt out of third-party vendor cookies for personalized advertising at <a href="https://www.aboutads.info/" target="_blank" rel="noopener" class="text-teal font-semibold underline">www.aboutads.info</a>.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">3. Log Files & External APIs</h3>
+                            <p>Like most standard websites, our web server may collect non-personally identifiable log data (browser type, IP address, timestamps) for security and analytics. Our Live Currency Converter fetches real-time exchange rates from a public third-party API without sharing personal user data.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">4. Children's Privacy</h3>
+                            <p>A-Calc does not knowingly collect any Personal Identifiable Information from children under the age of 13.</p>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-navy text-base mb-1">5. Consent & Contact</h3>
+                            <p>By using A-Calc, you hereby consent to our Privacy Policy. If you have questions about this policy, please contact us at <a href="mailto:info@a-calc.com" class="text-teal font-semibold underline">info@a-calc.com</a> or Mobile/WhatsApp <span class="font-semibold">+968 95511577</span>.</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- In-Content Ad Banner -->
+            <div class="ad-space w-full h-[90px]">
+                <span class="lang-ar">مساحة إعلانية وسطية لـ Google Ads (728x90)</span>
+                <span class="lang-en">In-Content Google Ads Space (728x90)</span>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="w-full bg-white border-t border-slate-200 mt-auto py-6 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+            <div class="ad-space w-full max-w-[728px] h-[90px]">
+                <span class="lang-ar">مساحة إعلانية سفلية لـ Google Ads (728x90)</span>
+                <span class="lang-en">Footer Google Ads Space (728x90)</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 md:gap-4 text-xs md:text-sm text-slate-600 font-semibold">
+                <button onclick="showSection('about-us')" class="hover:text-teal"><span class="lang-ar">من نحن</span><span class="lang-en">About Us</span></button>
+                <span>•</span>
+                <button onclick="showSection('contact-us')" class="hover:text-teal"><span class="lang-ar">تواصل معنا</span><span class="lang-en">Contact Us</span></button>
+                <span>•</span>
+                <button onclick="showSection('privacy-policy')" class="hover:text-teal"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></button>
+                <span>•</span>
+                <a href="mailto:info@a-calc.com" class="hover:text-teal">info@a-calc.com</a>
+                <span>•</span>
+                <a href="https://wa.me/96895511577" target="_blank" rel="noopener" class="hover:text-teal" dir="ltr">95511577</a>
+            </div>
+            <p class="text-xs text-slate-400">
+                © <span id="yr"></span> A-Calc. <span class="lang-ar">جميع الحقوق محفوظة.</span><span class="lang-en">All rights reserved.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('yr').innerText = new Date().getFullYear();
+
+        // ================= LANGUAGE & I18N =================
+        let currentLang = 'ar';
+        function isAr() { return currentLang === 'ar'; }
+
+        const selectTranslations = {
+            freq: {
+                ar: { '12':'شهرياً', '4':'ربع سنوي (كل 3 أشهر)', '2':'نصف سنوي (كل 6 أشهر)', '1':'سنوياً (كل 12 شهر)' },
+                en: { '12':'Monthly', '4':'Quarterly (Every 3 Months)', '2':'Semi-Annually (Every 6 Months)', '1':'Annually (Every 12 Months)' }
+            },
+            depComp: {
+                ar: {
+                    simple:'فائدة بسيطة (تصرف عند الاستحقاق)',
+                    '12':'تراكم شهري (Monthly Compound)',
+                    '4':'تراكم ربع سنوي (Quarterly)',
+                    '2':'تراكم نصف سنوي (Semi-Annually)',
+                    '1':'تراكم سنوي (Annually)'
+                },
+                en: {
+                    simple:'Simple Interest (Paid at Maturity)',
+                    '12':'Monthly Compounding',
+                    '4':'Quarterly Compounding',
+                    '2':'Semi-Annual Compounding',
+                    '1':'Annual Compounding'
+                }
+            },
+            goldPreset: {
+                ar: {
+                    manual:'إدخال يدوي للمصنعية',
+                    bullion:'سبائك / ليرات ذهبية (مصنعية منخفضة جداً)',
+                    simple:'سلاسل / أساور سادة (مصنعية خفيفة)',
+                    standard:'خواتم / أطقم يومية (مصنعية متوسطة)',
+                    traditional:'ذهب تقليدي / بحريني / عماني (مصنعية عالية)',
+                    designer:'ماركات عالمية / تصميم فاخر (مصنعية مرتفعة جداً)'
+                },
+                en: {
+                    manual:'Manual Making Charge Input',
+                    bullion:'Bullion / Gold Coins (Very Low Making)',
+                    simple:'Plain Chains / Bracelets (Light Making)',
+                    standard:'Rings / Daily Sets (Standard Making)',
+                    traditional:'Traditional / Bahraini / Omani Gold (High Making)',
+                    designer:'Designer / Luxury Brands (Premium Making)'
+                }
+            },
+            buildLevel: {
+                ar: { custom:'إدخال سعر المتر يدوياً', '95':'هيكل فقط (~95 / متر)', '140':'تشطيب عادي (~140 / متر)', '175':'تشطيب ديلوكس (~175 / متر)', '220':'سوبر ديلوكس (~220 / متر)' },
+                en: { custom:'Custom Cost per sqm', '95':'Skeleton Only (~95 / sqm)', '140':'Standard Finish (~140 / sqm)', '175':'Deluxe Finish (~175 / sqm)', '220':'Super Deluxe (~220 / sqm)' }
+            },
+            dimUnits: {
+                ar: { um:'ميكرومتر (µm)', mm:'مليمتر (mm)', cm:'سنتيمتر (cm)', m:'متر (m)', km:'كيلومتر (km)', in:'بوصة / إنش (in)', ft:'قدم (ft)', yd:'ياردة (yd)', mi:'ميل (mi)', nmi:'ميل بحري (nmi)' },
+                en: { um:'Micrometer (µm)', mm:'Millimeter (mm)', cm:'Centimeter (cm)', m:'Meter (m)', km:'Kilometer (km)', in:'Inch (in)', ft:'Foot (ft)', yd:'Yard (yd)', mi:'Mile (mi)', nmi:'Nautical Mile (nmi)' }
+            }
+        };
+
+        function updateSelectLabels() {
+            document.querySelectorAll('select[data-i18n-select]').forEach(sel => {
+                const key = sel.getAttribute('data-i18n-select');
+                const map = selectTranslations[key][currentLang];
+                Array.from(sel.options).forEach(opt => {
+                    if (map[opt.value]) opt.text = map[opt.value];
+                });
+            });
+            const aiIn = document.getElementById('ai-command-input');
+            aiIn.placeholder = isAr()
+                ? '✨ اسأل المساعد الذكي... مثال: وديعة 5000، قرض 10000، ذهب 21، مقاضي، سفر...'
+                : '✨ Ask Smart AI... e.g., deposit 5000, loan 10000, gold 21k, groceries, trip...';
+        }
+
+        function toggleLanguage() {
+            currentLang = isAr() ? 'en' : 'ar';
+            document.documentElement.setAttribute('lang', currentLang);
+            document.documentElement.setAttribute('dir', isAr() ? 'rtl' : 'ltr');
+            updateSelectLabels();
+            renderGroceryCatalog();
+            renderGroceryCart();
+        }
+
+        // ================= NAVIGATION WITH EXACT SCROLL & AUTO-COLLAPSE =================
+        let activeSectionId = 'loan-calc';
+        function showSection(id, shouldScroll = true) {
+            activeSectionId = id;
+            document.querySelectorAll('.calc-section').forEach(el => el.classList.add('hidden'));
+            const target = document.getElementById(id);
+            if (target) target.classList.remove('hidden');
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('nav-active');
+                if (btn.getAttribute('data-sec') === id) btn.classList.add('nav-active');
+            });
+
+            // Auto-collapse mobile/tablet sidebar menu so calculator immediately takes focus
+            if (window.innerWidth < 1024) {
+                const nav = document.getElementById('sidebar-nav');
+                if (nav && !nav.classList.contains('hidden')) {
+                    nav.classList.add('hidden');
+                }
+            }
+
+            if (shouldScroll) {
+                const mainCard = document.getElementById('main-content');
+                const topBar = document.getElementById('top-bar');
+                if (mainCard) {
+                    // Restart highlight pulse animation
+                    mainCard.classList.remove('section-highlight');
+                    void mainCard.offsetWidth;
+                    mainCard.classList.add('section-highlight');
+
+                    // Wait for layout settle (especially after mobile menu collapse) then scroll cleanly
+                    requestAnimationFrame(() => {
+                        setTimeout(() => {
+                            const barHeight = topBar ? topBar.getBoundingClientRect().height : 48;
+                            const targetY = mainCard.getBoundingClientRect().top + window.pageYOffset - barHeight - 14;
+                            window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
+                        }, 30);
+                    });
+                }
+            }
+        }
+
+        function getActiveTitle() {
+            const h2 = document.querySelector(`#${activeSectionId} h2`);
+            if (!h2) return 'A-Calc';
+            const span = h2.querySelector(isAr() ? '.lang-ar' : '.lang-en');
+            return span ? span.innerText.trim() : h2.innerText.trim();
+        }
+
+        // ================= SMART AI COMMAND BAR =================
+        function runAiCommand() {
+            const raw = document.getElementById('ai-command-input').value.trim();
+            const fb = document.getElementById('ai-command-feedback');
+            if (!raw) return;
+            const q = raw.toLowerCase();
+            const nums = raw.match(/\d+(\.\d+)?/g)?.map(Number) || [];
+
+            let dest = null;
+            let msgAr = '', msgEn = '';
+
+            if (/وديعة|ودائع|ادخار|عائد|فوائد البنك|deposit|saving|fixed|apy|yield/.test(q)) {
+                dest = 'deposit-calc';
+                if (nums[0]) document.getElementById('dep-amt').value = nums[0];
+                if (nums[1]) document.getElementById('dep-months').value = nums[1];
+                msgAr = '✨ تم توجيهك لحاسبة الودائع البنكية وتعبئة الأرقام المكتشفة.';
+                msgEn = '✨ Routed to Bank Deposit Calculator with detected values.';
+            } else if (/ذهب|مصنعية|عيار|gold|karat|gram/.test(q)) {
+                dest = 'gold-calc';
+                if (nums.length) {
+                    const k = nums.find(n => [18,21,22,24].includes(n));
+                    if (k) { document.getElementById('gold-karat').value = String(k); updateGoldDefaults(); }
+                    const g = nums.find(n => n !== k);
+                    if (g) document.getElementById('gold-grams').value = g;
+                }
+                msgAr = '✨ تم توجيهك لحاسبة الذهب وتعبئة المعطيات المكتشفة.';
+                msgEn = '✨ Routed to Gold Calculator with detected values.';
+            } else if (/مقاضي|راشن|سوبرماركت|تسوق|أكل|grocer|shop|market|food/.test(q)) {
+                dest = 'groceries-calc';
+                msgAr = '✨ تم فتح حاسبة المقاضي الخليجية.';
+                msgEn = '✨ Opened GCC Groceries Calculator.';
+            } else if (/سفر|رحلة|ميزانية|فندق|طيران|trip|travel|flight|vacation/.test(q)) {
+                dest = 'trip-budget';
+                if (nums[0]) document.getElementById('tr-people').value = nums[0];
+                if (nums[1]) document.getElementById('tr-days').value = nums[1];
+                msgAr = '✨ تم فتح حاسبة ميزانية السفر وتقسيم التكلفة.';
+                msgEn = '✨ Opened Trip Budget & Splitter.';
+            } else if (/سداد مبكر|تسوية|early|settle/.test(q)) {
+                dest = 'early-settlement';
+                if (nums[0]) document.getElementById('es-bal').value = nums[0];
+                msgAr = '✨ تم فتح حاسبة السداد المبكر.';
+                msgEn = '✨ Opened Early Settlement Calculator.';
+            } else if (/زيادة قرض|تجديد|topup|top up|top-up/.test(q)) {
+                dest = 'loan-topup';
+                if (nums[0]) document.getElementById('tu-bal').value = nums[0];
+                msgAr = '✨ تم فتح حاسبة زيادة القرض (Top-Up).';
+                msgEn = '✨ Opened Loan Top-Up Calculator.';
+            } else if (/قرض|تمويل|قسط|فائدة|استقطاع|loan|emi|dbr|bank/.test(q)) {
+                dest = 'loan-calc';
+                if (nums[0]) document.getElementById('l-amt').value = nums[0];
+                if (nums[1]) document.getElementById('l-months').value = nums[1];
+                msgAr = '✨ تم توجيهك لحاسبة القروض و DBR.';
+                msgEn = '✨ Routed to Loan & DBR Calculator.';
+            } else if (/بناء|منزل|بيت|مقاول|house|build|construct/.test(q)) {
+                dest = 'house-building';
+                if (nums[0]) document.getElementById('hb-area').value = nums[0];
+                msgAr = '✨ تم فتح حاسبة تكلفة البناء.';
+                msgEn = '✨ Opened House Building Cost Estimator.';
+            } else if (/تكييف|مكيف|طن|ac|ton|btu/.test(q)) {
+                dest = 'ac-calc';
+                msgAr = '✨ تم فتح حاسبة التكييف.';
+                msgEn = '✨ Opened AC Tonnage Calculator.';
+            } else if (/إضاءة|اضاءة|لمبة|لومن|light|lumen|watt/.test(q)) {
+                dest = 'lighting-calc';
+                msgAr = '✨ تم فتح حاسبة الإضاءة.';
+                msgEn = '✨ Opened Lighting Calculator.';
+            } else if (/سيراميك|بورسلين|بلاط|أرضية|ceramic|porcelain|tile/.test(q)) {
+                dest = 'ceramic-calc';
+                msgAr = '✨ تم فتح حاسبة السيراميك والبورسلين.';
+                msgEn = '✨ Opened Ceramic Calculator.';
+            } else if (/صبغ|دهان|طلاء|paint|wall/.test(q)) {
+                dest = 'paint-calc';
+                msgAr = '✨ تم فتح حاسبة الأصباغ.';
+                msgEn = '✨ Opened Paint Calculator.';
+            } else if (/عمل|دوام|إجازة|work|day|weekend/.test(q)) {
+                dest = 'working-days';
+                msgAr = '✨ تم فتح حاسبة أيام العمل.';
+                msgEn = '✨ Opened Working Days Calculator.';
+            } else if (/عمر|ميلاد|age|birth/.test(q)) {
+                dest = 'age-calc';
+                msgAr = '✨ تم فتح حاسبة العمر الدقيقة.';
+                msgEn = '✨ Opened Age Calculator.';
+            } else if (/قياس|متر|قدم|بوصة|ميل|سم|dimension|convert|meter|inch|feet|km/.test(q)) {
+                dest = 'dimensions';
+                if (nums[0]) document.getElementById('dim-val').value = nums[0];
+                msgAr = '✨ تم فتح محول القياسات الشامل.';
+                msgEn = '✨ Opened Dimensions Converter.';
+            } else if (/عملة|عملات|دولار|ريال|صرف|currency|usd|omr|sar|aed/.test(q)) {
+                dest = 'currency';
+                if (nums[0]) document.getElementById('curr-amt').value = nums[0];
+                msgAr = '✨ تم فتح محول العملات المباشر.';
+                msgEn = '✨ Opened Currency Converter.';
+            } else if (/خصوصية|privacy|adsense|cookie/.test(q)) {
+                dest = 'privacy-policy';
+                msgAr = '✨ تم فتح صفحة سياسة الخصوصية.';
+                msgEn = '✨ Opened Privacy Policy page.';
+            } else if (/تواصل|اتصل|رقم|واتساب|contact|email|phone/.test(q)) {
+                dest = 'contact-us';
+                msgAr = '✨ تم فتح صفحة التواصل معنا.';
+                msgEn = '✨ Opened Contact Us page.';
+            }
+
+            if (dest) {
+                showSection(dest, true);
+                fb.innerText = isAr() ? msgAr : msgEn;
+                fb.classList.remove('hidden');
+            } else {
+                fb.innerText = isAr() ? 'لم أتعرف على الأداة المطلوبة، جرب كلمات مثل: وديعة، قرض، ذهب، مقاضي، سفر، تكييف.' : 'Tool not recognized. Try keywords like: deposit, loan, gold, groceries, trip, AC.';
+                fb.classList.remove('hidden');
+            }
+        }
+
+        // ================= SHARE & AI BOX HELPERS =================
+        function renderAiBox(arText, enText) {
+            return `
+                <div class="ai-box">
+                    <div class="font-bold text-teal mb-1">
+                        <span class="lang-ar">✨ نصيحة المساعد الذكي (AI):</span>
+                        <span class="lang-en">✨ Smart AI Insight:</span>
+                    </div>
+                    <p class="lang-ar">${arText}</p>
+                    <p class="lang-en">${enText}</p>
+                </div>
+            `;
+        }
+
+        function renderShareButton(shareText) {
+            const safeText = encodeURIComponent(shareText);
+            return `
+                <div class="mt-4 pt-3 border-t flex flex-wrap gap-2">
+                    <button onclick="shareEncoded('${safeText}')" class="btn-share w-full md:w-auto">
+                        <span class="lang-ar">شارك النتيجة عبر واتساب / التطبيقات 📤</span>
+                        <span class="lang-en">Share Result via WhatsApp / Apps 📤</span>
+                    </button>
+                </div>
+            `;
+        }
+
+        function shareEncoded(encodedText) {
+            const text = decodeURIComponent(encodedText);
+            const link = window.location.href.split('#')[0];
+            const footer = isAr() ? `\n\nجرب الحاسبة مجاناً من هنا:\n${link}` : `\n\nTry this calculator for free:\n${link}`;
+            const fullText = `${getActiveTitle()}\n${text}${footer}`;
+            if (navigator.share) {
+                navigator.share({ title: 'A-Calc', text: fullText }).catch(() => {
+                    window.open(`https://wa.me/?text=${encodeURIComponent(fullText)}`, '_blank');
+                });
+            } else {
+                window.open(`https://wa.me/?text=${encodeURIComponent(fullText)}`, '_blank');
+            }
+        }
+
+        // ================= 1. LOAN CALCULATOR =================
+        function calcLoan() {
+            const p = parseFloat(document.getElementById('l-amt').value);
+            const rate = parseFloat(document.getElementById('l-rate').value) / 100;
+            const months = parseFloat(document.getElementById('l-months').value);
+            const freq = parseFloat(document.getElementById('l-freq').value);
+            const salary = parseFloat(document.getElementById('l-salary').value) || 0;
+            const existing = parseFloat(document.getElementById('l-existing').value) || 0;
+
+            if (!p || isNaN(rate) || !months || months <= 0) return;
+
+            const n = (months / 12) * freq;
+            const r = rate / freq;
+            const emi = r === 0 ? (p / n) : (p * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+            const totalPay = emi * n;
+            const totalInt = totalPay - p;
+            const monthlyEquiv = (emi * freq) / 12;
+            const intPct = (totalInt / totalPay) * 100;
+
+            let dbrHtmlAr = '', dbrHtmlEn = '', dbrShare = '';
+            let aiAr = '', aiEn = '';
+
+            if (salary > 0) {
+                const dbr = ((monthlyEquiv + existing) / salary) * 100;
+                const dbrColor = dbr > 50 ? 'text-red-600' : (dbr > 40 ? 'text-amber-600' : 'text-green-600');
+                dbrHtmlAr = `<p><strong>نسبة الاستقطاع (DBR):</strong> <span class="${dbrColor} font-bold">${dbr.toFixed(1)}%</span></p>`;
+                dbrHtmlEn = `<p><strong>Debt Burden Ratio (DBR):</strong> <span class="${dbrColor} font-bold">${dbr.toFixed(1)}%</span></p>`;
+                dbrShare = isAr() ? `\nنسبة الاستقطاع (DBR): ${dbr.toFixed(1)}%` : `\nDBR: ${dbr.toFixed(1)}%`;
+
+                if (dbr > 50) {
+                    aiAr = `نسبة الاستقطاع (${dbr.toFixed(1)}%) تتجاوز الحد القياسي (50%) لمعظم بنوك الخليج. فكّر في تمديد المدة بالأشهر أو تقليل مبلغ القرض لتحسين الأهلية.`;
+                    aiEn = `Your DBR (${dbr.toFixed(1)}%) exceeds the typical 50% banking threshold. Consider extending the tenor or reducing the principal to improve eligibility.`;
+                } else {
+                    aiAr = `نسبة الاستقطاع (${dbr.toFixed(1)}%) ضمن النطاق الآمن. تشكل الفوائد ${intPct.toFixed(1)}% من إجمالي ما ستدفعه؛ تقليل المدة بمقدار 12 شهراً يوفر جزءاً جيداً من الفوائد.`;
+                    aiEn = `Your DBR (${dbr.toFixed(1)}%) is within a healthy range. Interest makes up ${intPct.toFixed(1)}% of total payments; shortening the tenor saves significant interest.`;
+                }
+            } else {
+                aiAr = `تمثل الفوائد ${intPct.toFixed(1)}% من إجمالي القرض. يمكنك إدخال راتبك الشهري لحساب نسبة الاستقطاع (DBR) ومعرفة أهليتك الائتمانية.`;
+                aiEn = `Interest represents ${intPct.toFixed(1)}% of your total repayment. Enter your monthly salary above to also evaluate your Debt Burden Ratio (DBR).`;
+            }
+
+            const shareTxt = isAr()
+                ? `مبلغ القرض: ${p.toLocaleString()}\nالمدة: ${months} شهر\nالقسط: ${emi.toFixed(2)}\nإجمالي الفوائد: ${totalInt.toFixed(2)}\nالإجمالي مع الفوائد: ${totalPay.toFixed(2)}${dbrShare}`
+                : `Principal: ${p.toLocaleString()}\nTenor: ${months} months\nInstallment: ${emi.toFixed(2)}\nTotal Interest: ${totalInt.toFixed(2)}\nTotal Repayment: ${totalPay.toFixed(2)}${dbrShare}`;
+
+            document.getElementById('l-res').innerHTML = `
+                <div class="lang-ar space-y-1">
+                    <p><strong>قيمة القسط:</strong> <span class="text-teal font-bold text-lg">${emi.toFixed(2)}</span></p>
+                    <p><strong>إجمالي الفوائد:</strong> ${totalInt.toFixed(2)}</p>
+                    <p><strong>إجمالي القرض مع الفوائد:</strong> ${totalPay.toFixed(2)}</p>
+                    ${dbrHtmlAr}
+                </div>
+                <div class="lang-en space-y-1">
+                    <p><strong>Installment Amount:</strong> <span class="text-teal font-bold text-lg">${emi.toFixed(2)}</span></p>
+                    <p><strong>Total Interest:</strong> ${totalInt.toFixed(2)}</p>
+                    <p><strong>Total Loan (w/ Interest):</strong> ${totalPay.toFixed(2)}</p>
+                    ${dbrHtmlEn}
+                </div>
+                <div class="mt-3">
+                    <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden flex">
+                        <div class="bg-navy h-3" style="width:${(100 - intPct).toFixed(1)}%"></div>
+                        <div class="bg-teal h-3" style="width:${intPct.toFixed(1)}%"></div>
+                    </div>
+                    <div class="flex justify-between text-xs text-slate-500 mt-1">
+                        <span><span class="lang-ar">الأصل:</span><span class="lang-en">Principal:</span> ${(100 - intPct).toFixed(1)}%</span>
+                        <span><span class="lang-ar">الفائدة:</span><span class="lang-en">Interest:</span> ${intPct.toFixed(1)}%</span>
+                    </div>
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('l-res').classList.remove('hidden');
+        }
+
+        // ================= 2. NEW: BANK DEPOSIT CALCULATOR =================
+        function calcDeposit() {
+            const curr = document.getElementById('dep-curr').value;
+            const P = parseFloat(document.getElementById('dep-amt').value) || 0;
+            const ratePct = parseFloat(document.getElementById('dep-rate').value);
+            const months = parseFloat(document.getElementById('dep-months').value);
+            const compVal = document.getElementById('dep-comp').value;
+            const monthlyAdd = parseFloat(document.getElementById('dep-monthly').value) || 0;
+
+            if ((P <= 0 && monthlyAdd <= 0) || isNaN(ratePct) || !months || months <= 0) return;
+
+            const r = ratePct / 100;
+            const years = months / 12;
+            const totalContributed = P + (monthlyAdd * months);
+            let finalValue = 0;
+            let apyPct = ratePct;
+
+            if (compVal === 'simple') {
+                const initInt = P * r * years;
+                // Average time for recurring monthly deposits: (months + 1)/2 months
+                const recInt = monthlyAdd > 0 ? monthlyAdd * r * (months * (months + 1) / 2) / 12 : 0;
+                finalValue = totalContributed + initInt + recInt;
+                apyPct = ratePct;
+            } else {
+                const n = parseFloat(compVal);
+                const rPerPeriod = r / n;
+                const periods = n * years;
+                const fvPrincipal = P * Math.pow(1 + rPerPeriod, periods);
+                // Monthly effective rate equivalent to nominal compounding n times/yr
+                const effMonthlyRate = Math.pow(1 + rPerPeriod, n / 12) - 1;
+                const fvRecurring = monthlyAdd > 0
+                    ? (effMonthlyRate === 0 ? monthlyAdd * months : monthlyAdd * ((Math.pow(1 + effMonthlyRate, months) - 1) / effMonthlyRate))
+                    : 0;
+                finalValue = fvPrincipal + fvRecurring;
+                apyPct = (Math.pow(1 + rPerPeriod, n) - 1) * 100;
+            }
+
+            const interestEarned = Math.max(0, finalValue - totalContributed);
+            const avgMonthlyProfit = interestEarned / months;
+            const profitPct = finalValue > 0 ? (interestEarned / finalValue) * 100 : 0;
+
+            const aiAr = compVal === 'simple'
+                ? `العائد الإجمالي هو ${interestEarned.toFixed(2)} ${curr} (بمتوسط ${avgMonthlyProfit.toFixed(2)} ${curr} شهرياً). اختيار وديعة بعائد تراكمي شهري أو ربع سنوي يرفع العائد السنوي الفعلي (APY) مقارنة بالفائدة البسيطة.`
+                : `بفضل التراكم، ارتفع العائد السنوي الفعلي (APY) إلى ${apyPct.toFixed(2)}%. ستحقق ربحاً متوسطه ${avgMonthlyProfit.toFixed(2)} ${curr} شهرياً دون مخاطرة على رأس المال.`;
+            const aiEn = compVal === 'simple'
+                ? `Total profit is ${interestEarned.toFixed(2)} ${curr} (~${avgMonthlyProfit.toFixed(2)} ${curr}/month). Switching to monthly or quarterly compounding boosts your Effective Annual Yield (APY).`
+                : `Compounding lifts your Effective Annual Yield (APY) to ${apyPct.toFixed(2)}%, earning an average of ${avgMonthlyProfit.toFixed(2)} ${curr}/month with capital preservation.`;
+
+            const shareTxt = isAr()
+                ? `إجمالي الإيداعات: ${totalContributed.toLocaleString()} ${curr}\nالمدة: ${months} شهر | النسبة: ${ratePct}%\nإجمالي الأرباح / الفوائد: ${interestEarned.toFixed(2)} ${curr}\nالمبلغ النهائي عند الاستحقاق: ${finalValue.toFixed(2)} ${curr}\nالعائد الفعلي (APY): ${apyPct.toFixed(2)}%`
+                : `Total Deposited: ${totalContributed.toLocaleString()} ${curr}\nTenor: ${months} months | Rate: ${ratePct}%\nTotal Interest Earned: ${interestEarned.toFixed(2)} ${curr}\nFinal Maturity Value: ${finalValue.toFixed(2)} ${curr}\nEffective APY: ${apyPct.toFixed(2)}%`;
+
+            document.getElementById('dep-res').innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3 text-center">
+                    <div class="bg-teal-50 p-3 rounded-xl border border-teal-200">
+                        <p class="text-xs text-teal-700 font-bold"><span class="lang-ar">إجمالي الفائدة / الربح</span><span class="lang-en">Interest Earned</span></p>
+                        <p class="text-xl font-extrabold text-teal">${interestEarned.toFixed(2)} ${curr}</p>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border">
+                        <p class="text-xs text-slate-500 font-bold"><span class="lang-ar">المبلغ عند الاستحقاق</span><span class="lang-en">Final Maturity Value</span></p>
+                        <p class="text-xl font-extrabold text-navy">${finalValue.toFixed(2)} ${curr}</p>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border">
+                        <p class="text-xs text-slate-500 font-bold"><span class="lang-ar">العائد الفعلي (APY)</span><span class="lang-en">Effective APY</span></p>
+                        <p class="text-xl font-extrabold text-navy">${apyPct.toFixed(2)}%</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-600 flex flex-wrap justify-between gap-2 mb-2">
+                    <span><span class="lang-ar">إجمالي المبالغ المودعة:</span><span class="lang-en">Total Contributed:</span> <strong>${totalContributed.toLocaleString()} ${curr}</strong></span>
+                    <span><span class="lang-ar">متوسط الربح الشهري:</span><span class="lang-en">Avg Monthly Profit:</span> <strong>${avgMonthlyProfit.toFixed(2)} ${curr}</strong></span>
+                </div>
+                <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden flex">
+                    <div class="bg-navy h-3" style="width:${(100 - profitPct).toFixed(1)}%"></div>
+                    <div class="bg-teal h-3" style="width:${profitPct.toFixed(1)}%"></div>
+                </div>
+                <div class="flex justify-between text-xs text-slate-500 mt-1">
+                    <span><span class="lang-ar">رأس المال:</span><span class="lang-en">Principal:</span> ${(100 - profitPct).toFixed(1)}%</span>
+                    <span><span class="lang-ar">الأرباح:</span><span class="lang-en">Profit:</span> ${profitPct.toFixed(1)}%</span>
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('dep-res').classList.remove('hidden');
+        }
+
+        // ================= 3. EARLY SETTLEMENT =================
+        function calcEarlySettlement() {
+            const bal = parseFloat(document.getElementById('es-bal').value);
+            const rate = parseFloat(document.getElementById('es-rate').value) / 100;
+            const remM = parseFloat(document.getElementById('es-rem-months').value);
+            const pay = parseFloat(document.getElementById('es-pay').value);
+            if (!bal || isNaN(rate) || !remM || !pay) return;
+
+            const actualPay = Math.min(pay, bal);
+            const r = rate / 12;
+            const origEmi = r === 0 ? (bal / remM) : (bal * r * Math.pow(1 + r, remM)) / (Math.pow(1 + r, remM) - 1);
+            const currentTotalInterest = (origEmi * remM) - bal;
+
+            const newBal = bal - actualPay;
+            let newEmi = 0, newTotalInterest = 0;
+            if (newBal > 0) {
+                newEmi = r === 0 ? (newBal / remM) : (newBal * r * Math.pow(1 + r, remM)) / (Math.pow(1 + r, remM) - 1);
+                newTotalInterest = (newEmi * remM) - newBal;
+            }
+            const interestSaved = Math.max(0, currentTotalInterest - newTotalInterest);
+            const estFee1Pct = actualPay * 0.01;
+            const netBenefit = interestSaved - estFee1Pct;
+
+            const aiAr = netBenefit > 0
+                ? `خطوة مالية ممتازة! حتى لو فرض البنك رسوم سداد مبكر بنسبة 1% (${estFee1Pct.toFixed(2)})، سيظل صافي التوفير لديك حوالي ${netBenefit.toFixed(2)}.`
+                : `تنبيه: الفائدة الموفرة (${interestSaved.toFixed(2)}) قريبة من رسوم السداد المبكر المعتادة (~1%). تحقق من رسوم البنك قبل التنفيذ.`;
+            const aiEn = netBenefit > 0
+                ? `Smart financial move! Even with a typical 1% early settlement fee (${estFee1Pct.toFixed(2)}), your net savings remain around ${netBenefit.toFixed(2)}.`
+                : `Heads up: Interest saved (${interestSaved.toFixed(2)}) is close to a typical 1% settlement fee. Verify bank charges before proceeding.`;
+
+            const shareTxt = isAr()
+                ? `القسط الحالي: ${origEmi.toFixed(2)}\nالقسط الجديد: ${newBal <= 0 ? '0 (سداد كامل)' : newEmi.toFixed(2)}\nإجمالي الفائدة الموفرة: ${interestSaved.toFixed(2)}`
+                : `Current EMI: ${origEmi.toFixed(2)}\nNew EMI: ${newBal <= 0 ? '0 (Fully Settled)' : newEmi.toFixed(2)}\nTotal Interest Saved: ${interestSaved.toFixed(2)}`;
+
+            document.getElementById('es-res').innerHTML = `
+                <div class="lang-ar space-y-1">
+                    <p><strong>القسط الحالي المتبقي:</strong> ${origEmi.toFixed(2)}</p>
+                    <p><strong>القسط الجديد بعد السداد:</strong> ${newBal <= 0 ? '0 (تم السداد بالكامل)' : newEmi.toFixed(2)}</p>
+                    <p class="text-lg text-teal font-bold mt-2">إجمالي الفائدة الموفرة: ${interestSaved.toFixed(2)}</p>
+                </div>
+                <div class="lang-en space-y-1">
+                    <p><strong>Current EMI:</strong> ${origEmi.toFixed(2)}</p>
+                    <p><strong>New EMI after Settlement:</strong> ${newBal <= 0 ? '0 (Fully Settled)' : newEmi.toFixed(2)}</p>
+                    <p class="text-lg text-teal font-bold mt-2">Total Interest Saved: ${interestSaved.toFixed(2)}</p>
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('es-res').classList.remove('hidden');
+        }
+
+        // ================= 4. LOAN TOP-UP =================
+        function calcTopUp() {
+            const bal = parseFloat(document.getElementById('tu-bal').value);
+            const oldEmi = parseFloat(document.getElementById('tu-old-emi').value) || 0;
+            const add = parseFloat(document.getElementById('tu-add').value);
+            const rate = parseFloat(document.getElementById('tu-rate').value) / 100;
+            const n = parseFloat(document.getElementById('tu-months').value);
+            if (!bal || !add || isNaN(rate) || !n) return;
+
+            const newPrin = bal + add;
+            const r = rate / 12;
+            const emi = r === 0 ? (newPrin / n) : (newPrin * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+            const totalPay = emi * n;
+            const totalInt = totalPay - newPrin;
+            const diffEmi = oldEmi > 0 ? (emi - oldEmi) : null;
+
+            const aiAr = diffEmi !== null
+                ? (diffEmi > 0 ? `سيزيد قسطك الشهري بمقدار ${diffEmi.toFixed(2)} مقابل حصولك على سيولة إضافية قدرها ${add.toLocaleString()}. تأكد من بقاء نسبة الاستقطاع ضمن الحد المسموح.` : `سيقل قسطك الشهري بمقدار ${Math.abs(diffEmi).toFixed(2)} بسبب إعادة الجدولة على ${n} شهراً، لكن انتبه إلى إجمالي الفوائد الجديدة (${totalInt.toFixed(2)}).`)
+                : `إجمالي الفوائد على القرض المجدد سيكون ${totalInt.toFixed(2)} على مدى ${n} شهراً. أدخل القسط الحالي أعلاه لمقارنة الفرق الشهري.`;
+            const aiEn = diffEmi !== null
+                ? (diffEmi > 0 ? `Your monthly EMI increases by ${diffEmi.toFixed(2)} in exchange for ${add.toLocaleString()} extra cash. Ensure your DBR stays within bank limits.` : `Your monthly EMI drops by ${Math.abs(diffEmi).toFixed(2)} due to the ${n}-month stretch, though total new interest is ${totalInt.toFixed(2)}.`)
+                : `Total interest on the topped-up loan is ${totalInt.toFixed(2)} over ${n} months. Enter your current EMI above to compare monthly impact.`;
+
+            const shareTxt = isAr()
+                ? `إجمالي القرض الجديد: ${newPrin.toLocaleString()}\nالقسط الشهري الجديد: ${emi.toFixed(2)}\nإجمالي الفوائد الجديدة: ${totalInt.toFixed(2)}`
+                : `New Total Loan: ${newPrin.toLocaleString()}\nNew Monthly EMI: ${emi.toFixed(2)}\nNew Total Interest: ${totalInt.toFixed(2)}`;
+
+            document.getElementById('tu-res').innerHTML = `
+                <div class="lang-ar space-y-1">
+                    <p><strong>إجمالي القرض الجديد:</strong> ${newPrin.toLocaleString()}</p>
+                    <p><strong>السيولة الإضافية الصافية:</strong> ${add.toLocaleString()}</p>
+                    <p class="text-lg text-teal font-bold">القسط الشهري الجديد: ${emi.toFixed(2)}</p>
+                    ${diffEmi !== null ? `<p><strong>الفرق عن القسط الحالي:</strong> ${diffEmi >= 0 ? '+' : ''}${diffEmi.toFixed(2)}</p>` : ''}
+                </div>
+                <div class="lang-en space-y-1">
+                    <p><strong>New Total Loan:</strong> ${newPrin.toLocaleString()}</p>
+                    <p><strong>Net Cash in Hand:</strong> ${add.toLocaleString()}</p>
+                    <p class="text-lg text-teal font-bold">New Monthly EMI: ${emi.toFixed(2)}</p>
+                    ${diffEmi !== null ? `<p><strong>Change vs Current EMI:</strong> ${diffEmi >= 0 ? '+' : ''}${diffEmi.toFixed(2)}</p>` : ''}
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('tu-res').classList.remove('hidden');
+        }
+
+        // ================= 5. GOLD BUYING CALCULATOR =================
+        const goldBase24K_OMR = 34.5;
+        const currRatesFromOMR = { OMR: 1, SAR: 9.75, AED: 9.55, KWD: 0.80, BHD: 0.98, QAR: 9.46, USD: 2.60 };
+        const makingPresetsOMR = { bullion: 0.6, simple: 2.5, standard: 4.5, traditional: 7.0, designer: 12.0 };
+
+        function updateGoldDefaults() {
+            const curr = document.getElementById('gold-curr').value;
+            const karat = parseInt(document.getElementById('gold-karat').value);
+            const mult = currRatesFromOMR[curr] || 1;
+            const purity = karat / 24;
+            const estPrice = goldBase24K_OMR * purity * mult;
+            document.getElementById('gold-price').value = estPrice.toFixed(2);
+            applyMakingPreset();
+        }
+
+        function applyMakingPreset() {
+            const preset = document.getElementById('gold-making-preset').value;
+            const curr = document.getElementById('gold-curr').value;
+            const mult = currRatesFromOMR[curr] || 1;
+            if (preset !== 'manual' && makingPresetsOMR[preset] !== undefined) {
+                document.getElementById('gold-making-val').value = (makingPresetsOMR[preset] * mult).toFixed(2);
+            }
+        }
+
+        function calcGold() {
+            const curr = document.getElementById('gold-curr').value;
+            const karat = document.getElementById('gold-karat').value;
+            const grams = parseFloat(document.getElementById('gold-grams').value);
+            const pricePerG = parseFloat(document.getElementById('gold-price').value);
+            const makingPerG = parseFloat(document.getElementById('gold-making-val').value) || 0;
+            const vatPct = parseFloat(document.getElementById('gold-vat').value) || 0;
+
+            if (!grams || !pricePerG) return;
+
+            const rawGoldCost = grams * pricePerG;
+            const totalMaking = grams * makingPerG;
+            const subtotal = rawGoldCost + totalMaking;
+            const vatAmt = subtotal * (vatPct / 100);
+            const grandTotal = subtotal + vatAmt;
+            const allInPerG = grandTotal / grams;
+            const makingRatio = (totalMaking / rawGoldCost) * 100;
+
+            let aiAr = '', aiEn = '';
+            if (makingRatio > 18) {
+                aiAr = `نسبة المصنعية تمثل ${makingRatio.toFixed(1)}% من قيمة الذهب الخام، وهي مرتفعة نسبياً (مناسبة للزينة لكنها تقلل العائد عند إعادة البيع). حاول التفاوض على المصنعية.`;
+                aiEn = `Making charges are ${makingRatio.toFixed(1)}% of raw gold value—high for investment/resale, though common for intricate jewelry. Consider negotiating.`;
+            } else if (makingRatio <= 6) {
+                aiAr = `نسبة المصنعية ممتازة (${makingRatio.toFixed(1)}% فقط من قيمة الذهب)، مما يجعل هذه القطعة خياراً رائعاً للادخار وحفظ القيمة.`;
+                aiEn = `Excellent low making charge ratio (${makingRatio.toFixed(1)}%), making this a strong choice for value retention and savings.`;
+            } else {
+                aiAr = `نسبة المصنعية (${makingRatio.toFixed(1)}%) ضمن المعدل المعتدل المتعارف عليه في أسواق الذهب بالخليج.`;
+                aiEn = `Your making charge ratio (${makingRatio.toFixed(1)}%) falls within the standard market range for GCC gold jewelry.`;
+            }
+
+            const shareTxt = isAr()
+                ? `ذهب عيار ${karat} | الوزن: ${grams} جم\nقيمة الذهب الخام: ${rawGoldCost.toFixed(2)} ${curr}\nإجمالي المصنعية: ${totalMaking.toFixed(2)} ${curr}\nالضريبة (${vatPct}%): ${vatAmt.toFixed(2)} ${curr}\nالإجمالي النهائي: ${grandTotal.toFixed(2)} ${curr}`
+                : `${karat}K Gold | Weight: ${grams}g\nRaw Gold: ${rawGoldCost.toFixed(2)} ${curr}\nTotal Making: ${totalMaking.toFixed(2)} ${curr}\nVAT (${vatPct}%): ${vatAmt.toFixed(2)} ${curr}\nGrand Total: ${grandTotal.toFixed(2)} ${curr}`;
+
+            document.getElementById('gold-res').innerHTML = `
+                <div class="lang-ar space-y-1">
+                    <p><strong>قيمة الذهب الخام (${grams} جم × ${pricePerG}):</strong> ${rawGoldCost.toFixed(2)} ${curr}</p>
+                    <p><strong>إجمالي المصنعية (${grams} جم × ${makingPerG}):</strong> ${totalMaking.toFixed(2)} ${curr} <span class="text-xs text-slate-500">(${makingRatio.toFixed(1)}%)</span></p>
+                    <p><strong>الضريبة (${vatPct}%):</strong> ${vatAmt.toFixed(2)} ${curr}</p>
+                    <p class="text-xl text-teal font-bold mt-2">الإجمالي النهائي: ${grandTotal.toFixed(2)} ${curr}</p>
+                    <p class="text-xs text-slate-500">متوسط سعر الجرام الشامل: ${allInPerG.toFixed(2)} ${curr}</p>
+                </div>
+                <div class="lang-en space-y-1">
+                    <p><strong>Raw Gold Value (${grams}g × ${pricePerG}):</strong> ${rawGoldCost.toFixed(2)} ${curr}</p>
+                    <p><strong>Total Making Charges (${grams}g × ${makingPerG}):</strong> ${totalMaking.toFixed(2)} ${curr} <span class="text-xs text-slate-500">(${makingRatio.toFixed(1)}%)</span></p>
+                    <p><strong>VAT (${vatPct}%):</strong> ${vatAmt.toFixed(2)} ${curr}</p>
+                    <p class="text-xl text-teal font-bold mt-2">Grand Total: ${grandTotal.toFixed(2)} ${curr}</p>
+                    <p class="text-xs text-slate-500">All-in Price per Gram: ${allInPerG.toFixed(2)} ${curr}</p>
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('gold-res').classList.remove('hidden');
+        }
+
+        // ================= 6. CURRENCY CONVERTER =================
+        function swapCurrencies() {
+            const f = document.getElementById('curr-from');
+            const t = document.getElementById('curr-to');
+            const tmp = f.value; f.value = t.value; t.value = tmp;
+        }
+
+        async function calcCurrency() {
+            const amt = parseFloat(document.getElementById('curr-amt').value);
+            const f = document.getElementById('curr-from').value;
+            const t = document.getElementById('curr-to').value;
+            if (!amt) return;
+
+            const box = document.getElementById('curr-res');
+            box.innerHTML = `<p class="lang-ar">جاري تحديث سعر الصرف...</p><p class="lang-en">Fetching live exchange rate...</p>`;
+            box.classList.remove('hidden');
+
+            try {
+                const res = await fetch(`https://api.exchangerate-api.com/v4/latest/${f}`);
+                const data = await res.json();
+                const rate = data.rates[t];
+                const final = amt * rate;
+                const shareTxt = `${amt} ${f} = ${final.toFixed(3)} ${t} (1 ${f} = ${rate} ${t})`;
+                box.innerHTML = `
+                    <div class="lang-ar"><p>سعر الصرف المباشر: 1 ${f} = ${rate} ${t}</p><p class="text-xl text-teal font-bold mt-1">${amt} ${f} = ${final.toFixed(3)} ${t}</p></div>
+                    <div class="lang-en"><p>Live Rate: 1 ${f} = ${rate} ${t}</p><p class="text-xl text-teal font-bold mt-1">${amt} ${f} = ${final.toFixed(3)} ${t}</p></div>
+                    ${renderShareButton(shareTxt)}
+                `;
+            } catch (e) {
+                box.innerHTML = `<p class="text-red-600 font-semibold"><span class="lang-ar">تعذر جلب السعر حالياً، يرجى التحقق من الاتصال بالإنترنت.</span><span class="lang-en">Unable to fetch live rates. Please check your connection.</span></p>`;
+            }
+        }
+
+        // ================= 7. GCC GROCERIES CALCULATOR =================
+        const groceryCatalog = [
+            { id: 'rice5', ar: 'أرز بسمتي (5 كجم)', en: 'Basmati Rice (5 kg)', omr: 3.80 },
+            { id: 'rice10', ar: 'أرز بسمتي (10 كجم)', en: 'Basmati Rice (10 kg)', omr: 7.40 },
+            { id: 'oil', ar: 'زيت طبخ (1.5 لتر)', en: 'Cooking Oil (1.5L)', omr: 1.35 },
+            { id: 'olive', ar: 'زيت زيتون بكر (500 مل)', en: 'Olive Oil (500ml)', omr: 2.60 },
+            { id: 'sugar', ar: 'سكر ناعم (2 كجم)', en: 'Sugar (2 kg)', omr: 0.90 },
+            { id: 'flour', ar: 'طحين رقم 1 (2 كجم)', en: 'All-Purpose Flour (2 kg)', omr: 0.75 },
+            { id: 'chicken', ar: 'دجاج طازج (1 كجم)', en: 'Fresh Chicken (1 kg)', omr: 1.65 },
+            { id: 'beef', ar: 'لحم طازج (1 كجم)', en: 'Fresh Beef/Lamb (1 kg)', omr: 4.50 },
+            { id: 'fish', ar: 'سمك طازج (1 كجم)', en: 'Fresh Fish (1 kg)', omr: 3.20 },
+            { id: 'eggs', ar: 'بيض طازج (30 حبة)', en: 'Fresh Eggs (30 pcs)', omr: 1.75 },
+            { id: 'milk', ar: 'حليب طازج (2 لتر)', en: 'Fresh Milk (2L)', omr: 1.15 },
+            { id: 'milkpow', ar: 'حليب مجفف (1.8 كجم)', en: 'Milk Powder (1.8 kg)', omr: 5.50 },
+            { id: 'cheese', ar: 'جبن كريمي / شرائح', en: 'Cream/Sliced Cheese', omr: 1.45 },
+            { id: 'laban', ar: 'لبن طازج (2 لتر)', en: 'Fresh Laban (2L)', omr: 1.05 },
+            { id: 'bread', ar: 'خبز عربي / توست', en: 'Arabic Bread / Toast', omr: 0.45 },
+            { id: 'tea', ar: 'شاي أحمر (100 كيس)', en: 'Black Tea (100 bags)', omr: 1.60 },
+            { id: 'coffee', ar: 'قهوة عربية / تركية (500 جم)', en: 'Arabic/Turkish Coffee (500g)', omr: 2.80 },
+            { id: 'water', ar: 'كرتون مياه شرب (24 عبوة)', en: 'Bottled Water (24 pack)', omr: 1.25 },
+            { id: 'juice', ar: 'عصير طبيعي (1.5 لتر)', en: 'Fruit Juice (1.5L)', omr: 0.95 },
+            { id: 'tomato', ar: 'طماطم (1 كجم)', en: 'Tomatoes (1 kg)', omr: 0.45 },
+            { id: 'onion', ar: 'بصل (2 كجم)', en: 'Onions (2 kg)', omr: 0.65 },
+            { id: 'potato', ar: 'بطاطس (2 كجم)', en: 'Potatoes (2 kg)', omr: 0.70 },
+            { id: 'banana', ar: 'موز (1 كجم)', en: 'Bananas (1 kg)', omr: 0.55 },
+            { id: 'apple', ar: 'تفاح (1 كجم)', en: 'Apples (1 kg)', omr: 0.85 },
+            { id: 'dates', ar: 'تمر فاخر (1 كجم)', en: 'Dates (1 kg)', omr: 2.20 },
+            { id: 'pasta', ar: 'معكرونة (500 جم)', en: 'Pasta (500g)', omr: 0.45 },
+            { id: 'tomatopaste', ar: 'معجون طماطم (8 علب)', en: 'Tomato Paste (8 cans)', omr: 1.20 },
+            { id: 'tuna', ar: 'تونة معلبة (3 علب)', en: 'Canned Tuna (3 pack)', omr: 1.50 },
+            { id: 'detergent', ar: 'مسحوق غسيل ملابس (3 كجم)', en: 'Laundry Detergent (3 kg)', omr: 3.10 },
+            { id: 'dishsoap', ar: 'سائل غسيل صحون (1 لتر)', en: 'Dishwashing Liquid (1L)', omr: 0.85 },
+            { id: 'tissue', ar: 'مناديل ورقية (عبوة عائلية)', en: 'Facial Tissues (Pack)', omr: 1.50 },
+            { id: 'shampoo', ar: 'شامبو / سائل استحمام', en: 'Shampoo / Body Wash', omr: 1.90 }
+        ];
+
+        let groceryCart = [];
+
+        function getGrocMult() {
+            const curr = document.getElementById('groc-curr').value;
+            return currRatesFromOMR[curr] || 1;
+        }
+
+        function renderGroceryCatalog() {
+            const q = (document.getElementById('groc-search').value || '').trim().toLowerCase();
+            const curr = document.getElementById('groc-curr').value;
+            const mult = getGrocMult();
+            const container = document.getElementById('groc-catalog');
+
+            const filtered = groceryCatalog.filter(item =>
+                item.ar.toLowerCase().includes(q) || item.en.toLowerCase().includes(q)
+            );
+
+            container.innerHTML = filtered.map(item => {
+                const price = (item.omr * mult).toFixed(2);
+                return `
+                    <div class="bg-white p-2.5 rounded-lg border flex justify-between items-center gap-2 hover:border-teal-400 transition">
+                        <div class="text-xs">
+                            <p class="font-bold text-navy">${isAr() ? item.ar : item.en}</p>
+                            <p class="text-teal font-semibold">${price} ${curr}</p>
+                        </div>
+                        <button onclick="addGroceryToCart('${item.id}')" class="bg-teal hover:bg-teal-700 text-white px-2.5 py-1 rounded text-xs font-bold">+</button>
+                    </div>
+                `;
+            }).join('') || `<p class="text-xs text-slate-500 col-span-full text-center py-4">${isAr() ? 'لا توجد نتائج مطابقة' : 'No matching items'}</p>`;
+        }
+
+        function addGroceryToCart(id) {
+            const existing = groceryCart.find(i => i.id === id);
+            if (existing) {
+                existing.qty++;
+            } else {
+                const item = groceryCatalog.find(i => i.id === id);
+                if (item) groceryCart.push({ ...item, qty: 1 });
+            }
+            renderGroceryCart();
+        }
+
+        function addCustomGrocery() {
+            const name = document.getElementById('groc-custom-name').value.trim();
+            const priceInput = parseFloat(document.getElementById('groc-custom-price').value);
+            if (!name || isNaN(priceInput) || priceInput <= 0) return;
+            const mult = getGrocMult();
+            groceryCart.push({
+                id: 'custom_' + Date.now(),
+                ar: name,
+                en: name,
+                omr: priceInput / mult,
+                qty: 1
+            });
+            document.getElementById('groc-custom-name').value = '';
+            document.getElementById('groc-custom-price').value = '';
+            renderGroceryCart();
+        }
+
+        function updateGroceryQty(id, delta) {
+            const idx = groceryCart.findIndex(i => i.id === id);
+            if (idx === -1) return;
+            groceryCart[idx].qty += delta;
+            if (groceryCart[idx].qty <= 0) groceryCart.splice(idx, 1);
+            renderGroceryCart();
+        }
+
+        function clearGroceryCart() {
+            groceryCart = [];
+            renderGroceryCart();
+        }
+
+        function renderGroceryCart() {
+            const curr = document.getElementById('groc-curr').value;
+            const mult = getGrocMult();
+            const listEl = document.getElementById('groc-cart-items');
+            const totalEl = document.getElementById('groc-cart-total');
+
+            if (groceryCart.length === 0) {
+                listEl.innerHTML = `<p class="text-slate-400 text-center py-3">${isAr() ? 'قائمة مشترياتك فارغة. اضغط (+) لإضافة المنتجات.' : 'Your list is empty. Click (+) above to add items.'}</p>`;
+                totalEl.innerHTML = '';
+                return;
+            }
+
+            let grandTotal = 0;
+            let shareLines = [];
+            listEl.innerHTML = groceryCart.map(item => {
+                const unitPrice = item.omr * mult;
+                const lineTotal = unitPrice * item.qty;
+                grandTotal += lineTotal;
+                const label = isAr() ? item.ar : item.en;
+                shareLines.push(`- ${label} (×${item.qty}): ${lineTotal.toFixed(2)} ${curr}`);
+                return `
+                    <div class="flex justify-between items-center bg-white p-2.5 rounded-lg border">
+                        <div>
+                            <span class="font-bold text-navy">${label}</span>
+                            <span class="text-xs text-slate-500 block">${unitPrice.toFixed(2)} ${curr} × ${item.qty} = <strong>${lineTotal.toFixed(2)} ${curr}</strong></span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <button onclick="updateGroceryQty('${item.id}', -1)" class="bg-slate-200 hover:bg-slate-300 w-7 h-7 rounded font-bold">-</button>
+                            <span class="w-6 text-center font-bold">${item.qty}</span>
+                            <button onclick="updateGroceryQty('${item.id}', 1)" class="bg-teal text-white w-7 h-7 rounded font-bold">+</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const itemCount = groceryCart.reduce((s, i) => s + i.qty, 0);
+            const shareTxt = shareLines.join('\n') + `\n\n${isAr() ? 'الإجمالي التقديري' : 'Estimated Total'}: ${grandTotal.toFixed(2)} ${curr}`;
+
+            const aiAr = `تضم قائمتك ${itemCount} منتجاً بتكلفة تقديرية ${grandTotal.toFixed(2)} ${curr}. شراء الأصناف الأساسية (الأرز، الزيت، المنظفات) بالعبوات العائلية أو أثناء العروض الأسبوعية يوفر عادةً 10-15%.`;
+            const aiEn = `Your list has ${itemCount} items totaling ~${grandTotal.toFixed(2)} ${curr}. Buying staples (rice, oil, detergent) in bulk or during weekly promos typically saves 10–15%.`;
+
+            totalEl.innerHTML = `
+                <div class="flex justify-between items-center text-lg font-extrabold text-teal">
+                    <span><span class="lang-ar">الإجمالي التقديري:</span><span class="lang-en">Estimated Total:</span></span>
+                    <span>${grandTotal.toFixed(2)} ${curr}</span>
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+        }
+
+        // ================= 8. TRIP BUDGET & SPLITTER =================
+        function calcTripBudget() {
+            const name = document.getElementById('tr-name').value.trim();
+            const curr = document.getElementById('tr-curr').value;
+            const people = Math.max(1, parseInt(document.getElementById('tr-people').value) || 1);
+            const days = Math.max(1, parseInt(document.getElementById('tr-days').value) || 1);
+            const flights = parseFloat(document.getElementById('tr-flights').value) || 0;
+            const hotelPerNight = parseFloat(document.getElementById('tr-hotel').value) || 0;
+            const foodPerDay = parseFloat(document.getElementById('tr-food').value) || 0;
+            const act = parseFloat(document.getElementById('tr-act').value) || 0;
+            const shop = parseFloat(document.getElementById('tr-shop').value) || 0;
+            const bufferPct = parseFloat(document.getElementById('tr-buffer').value) || 0;
+
+            const hotelTotal = hotelPerNight * days;
+            const foodTotal = foodPerDay * days;
+            const baseTotal = flights + hotelTotal + foodTotal + act + shop;
+            if (baseTotal <= 0) return;
+
+            const bufferAmt = baseTotal * (bufferPct / 100);
+            const grandTotal = baseTotal + bufferAmt;
+            const perPerson = grandTotal / people;
+            const perPersonDay = perPerson / days;
+
+            const hotelPct = (hotelTotal / baseTotal) * 100;
+            const aiAr = hotelPct > 45
+                ? `السكن يستهلك ${hotelPct.toFixed(0)}% من ميزانية الرحلة. مقارنة الشقق الفندقية أو الحجز المبكر قد يخفض التكلفة الإجمالية بشكل ملحوظ.`
+                : `توزيع ميزانية الرحلة متوازن (${days} أيام لـ ${people} مسافر). وجود احتياطي ${bufferPct}% (${bufferAmt.toFixed(2)} ${curr}) يحميك من أي مصاريف مفاجئة.`;
+            const aiEn = hotelPct > 45
+                ? `Accommodation takes up ${hotelPct.toFixed(0)}% of your base budget. Comparing serviced apartments or early bookings could noticeably reduce costs.`
+                : `Well-balanced budget for ${people} traveler(s) over ${days} day(s). Your ${bufferPct}% emergency buffer (${bufferAmt.toFixed(2)} ${curr}) covers unexpected expenses.`;
+
+            const titleLine = name ? (isAr() ? `الرحلة: ${name}\n` : `Trip: ${name}\n`) : '';
+            const shareTxt = isAr()
+                ? `${titleLine}المدة: ${days} أيام | المسافرون: ${people}\nالإجمالي (شامل الطوارئ): ${grandTotal.toFixed(2)} ${curr}\nنصيب كل مسافر: ${perPerson.toFixed(2)} ${curr}\nالتكلفة اليومية للفرد: ${perPersonDay.toFixed(2)} ${curr}`
+                : `${titleLine}Duration: ${days} days | Travelers: ${people}\nGrand Total (w/ buffer): ${grandTotal.toFixed(2)} ${curr}\nCost per Traveler: ${perPerson.toFixed(2)} ${curr}\nDaily Cost per Traveler: ${perPersonDay.toFixed(2)} ${curr}`;
+
+            document.getElementById('tr-res').innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3 text-center">
+                    <div class="bg-white p-3 rounded-xl border">
+                        <p class="text-xs text-slate-500"><span class="lang-ar">إجمالي الرحلة</span><span class="lang-en">Total Trip Cost</span></p>
+                        <p class="text-xl font-extrabold text-navy">${grandTotal.toFixed(2)} ${curr}</p>
+                    </div>
+                    <div class="bg-teal-50 p-3 rounded-xl border border-teal-200">
+                        <p class="text-xs text-teal-700 font-bold"><span class="lang-ar">نصيب كل مسافر (${people})</span><span class="lang-en">Per Traveler (${people})</span></p>
+                        <p class="text-xl font-extrabold text-teal">${perPerson.toFixed(2)} ${curr}</p>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border">
+                        <p class="text-xs text-slate-500"><span class="lang-ar">يومياً لكل مسافر</span><span class="lang-en">Daily / Traveler</span></p>
+                        <p class="text-xl font-extrabold text-navy">${perPersonDay.toFixed(2)} ${curr}</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-600 grid grid-cols-2 sm:grid-cols-3 gap-2 border-t pt-2">
+                    <span>✈️ <span class="lang-ar">المواصلات:</span><span class="lang-en">Transport:</span> ${flights.toFixed(2)}</span>
+                    <span>🏨 <span class="lang-ar">السكن:</span><span class="lang-en">Hotel:</span> ${hotelTotal.toFixed(2)}</span>
+                    <span>🍽️ <span class="lang-ar">الطعام:</span><span class="lang-en">Food:</span> ${foodTotal.toFixed(2)}</span>
+                    <span>🎡 <span class="lang-ar">الأنشطة:</span><span class="lang-en">Activities:</span> ${act.toFixed(2)}</span>
+                    <span>🛍️ <span class="lang-ar">التسوق:</span><span class="lang-en">Shopping:</span> ${shop.toFixed(2)}</span>
+                    <span>🛡️ <span class="lang-ar">الطوارئ:</span><span class="lang-en">Buffer:</span> ${bufferAmt.toFixed(2)}</span>
+                </div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('tr-res').classList.remove('hidden');
+        }
+
+        // ================= 9. WORKING DAYS =================
+        function calcWorkingDays() {
+            const sVal = document.getElementById('wd-start').value;
+            const eVal = document.getElementById('wd-end').value;
+            if (!sVal || !eVal) return;
+            const start = new Date(sVal);
+            const end = new Date(eVal);
+            if (start > end) return;
+
+            const weekends = Array.from(document.querySelectorAll('.wd-weekend:checked')).map(cb => parseInt(cb.value));
+            let work = 0, total = 0;
+            const cur = new Date(start);
+            while (cur <= end) {
+                total++;
+                if (!weekends.includes(cur.getDay())) work++;
+                cur.setDate(cur.getDate() + 1);
+            }
+            const off = total - work;
+            const shareTxt = isAr()
+                ? `الفترة: ${sVal} إلى ${eVal}\nأيام العمل الفعلية: ${work} يوم\nأيام الإجازة الأسبوعية: ${off} يوم\nالإجمالي: ${total} يوم`
+                : `Period: ${sVal} to ${eVal}\nWorking Days: ${work}\nWeekend Days: ${off}\nTotal Calendar Days: ${total}`;
+
+            document.getElementById('wd-res').innerHTML = `
+                <div class="lang-ar space-y-1">
+                    <p class="text-xl text-teal font-bold">عدد أيام العمل الفعلية: ${work} يوم</p>
+                    <p class="text-sm text-slate-600">إجمالي الأيام: ${total} يوم | أيام العطل الأسبوعية: ${off} يوم</p>
+                </div>
+                <div class="lang-en space-y-1">
+                    <p class="text-xl text-teal font-bold">Actual Working Days: ${work} Days</p>
+                    <p class="text-sm text-slate-600">Total Days: ${total} | Excluded Weekends: ${off}</p>
+                </div>
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('wd-res').classList.remove('hidden');
+        }
+
+        // ================= 10. AGE CALCULATOR =================
+        function calcAge() {
+            const dobVal = document.getElementById('age-dob').value;
+            if (!dobVal) return;
+            const dob = new Date(dobVal);
+            const now = new Date();
+            if (isNaN(dob) || dob > now) return;
+
+            let y = now.getFullYear() - dob.getFullYear();
+            let m = now.getMonth() - dob.getMonth();
+            let d = now.getDate() - dob.getDate();
+            if (d < 0) {
+                m--;
+                d += new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+            }
+            if (m < 0) { y--; m += 12; }
+
+            const totalDays = Math.floor((now - dob) / (1000 * 60 * 60 * 24));
+            const totalWeeks = Math.floor(totalDays / 7);
+            const totalMonths = y * 12 + m;
+
+            let nextBday = new Date(now.getFullYear(), dob.getMonth(), dob.getDate());
+            if (nextBday < now) nextBday.setFullYear(now.getFullYear() + 1);
+            const daysToBday = Math.ceil((nextBday - now) / (1000 * 60 * 60 * 24));
+
+            const shareTxt = isAr()
+                ? `العمر: ${y} سنة و ${m} شهر و ${d} يوم\nبالأشهر: ${totalMonths.toLocaleString()} شهر\nبالأسابيع: ${totalWeeks.toLocaleString()} أسبوع\nبالأيام: ${totalDays.toLocaleString()} يوم`
+                : `Age: ${y} years, ${m} months, ${d} days\nTotal Months: ${totalMonths.toLocaleString()}\nTotal Weeks: ${totalWeeks.toLocaleString()}\nTotal Days: ${totalDays.toLocaleString()}`;
+
+            document.getElementById('age-res').innerHTML = `
+                <div class="lang-ar space-y-1">
+                    <p class="text-xl text-teal font-bold">${y} سنة، و ${m} شهر، و ${d} يوم</p>
+                    <p><strong>إجمالي الأشهر:</strong> ${totalMonths.toLocaleString()} شهر</p>
+                    <p><strong>إجمالي الأسابيع:</strong> ${totalWeeks.toLocaleString()} أسبوع</p>
+                    <p><strong>إجمالي الأيام:</strong> ${totalDays.toLocaleString()} يوم</p>
+                    <p class="text-sm text-navy mt-1">🎂 متبقي على عيد ميلادك القادم: <strong>${daysToBday} يوم</strong></p>
+                </div>
+                <div class="lang-en space-y-1">
+                    <p class="text-xl text-teal font-bold">${y} Years, ${m} Months, ${d} Days</p>
+                    <p><strong>Total Months:</strong> ${totalMonths.toLocaleString()}</p>
+                    <p><strong>Total Weeks:</strong> ${totalWeeks.toLocaleString()}</p>
+                    <p><strong>Total Days:</strong> ${totalDays.toLocaleString()}</p>
+                    <p class="text-sm text-navy mt-1">🎂 Days until next birthday: <strong>${daysToBday} days</strong></p>
+                </div>
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('age-res').classList.remove('hidden');
+        }
+
+        // ================= 11. HOUSE BUILDING =================
+        function applyBuildingPreset() {
+            const val = document.getElementById('hb-level').value;
+            if (val !== 'custom') document.getElementById('hb-cost').value = val;
+        }
+
+        function calcHouseBuilding() {
+            const area = parseFloat(document.getElementById('hb-area').value);
+            const cost = parseFloat(document.getElementById('hb-cost').value);
+            if (!area || !cost) return;
+            const total = area * cost;
+            const struct = total * 0.45;
+            const mep = total * 0.20;
+            const finish = total * 0.35;
+
+            const aiAr = `توزيع تقديري لمراحل البناء: الهيكل الأسود (~45% = ${struct.toLocaleString()})، الكهرباء والسباكة (~20% = ${mep.toLocaleString()})، التشطيبات (~35% = ${finish.toLocaleString()}). يُنصح بإضافة 10% احتياطي لتقلبات أسعار المواد.`;
+            const aiEn = `Typical stage split: Structure (~45% = ${struct.toLocaleString()}), MEP (~20% = ${mep.toLocaleString()}), Finishing (~35% = ${finish.toLocaleString()}). Keep a 10% contingency for material price shifts.`;
+            const shareTxt = isAr()
+                ? `مساحة البناء: ${area} م² | سعر المتر: ${cost}\nالتكلفة التقديرية الإجمالية: ${total.toLocaleString()}`
+                : `Building Area: ${area} sqm | Cost/sqm: ${cost}\nEstimated Total Cost: ${total.toLocaleString()}`;
+
+            document.getElementById('hb-res').innerHTML = `
+                <p class="text-xl text-teal font-bold lang-ar">التكلفة التقديرية للبناء: ${total.toLocaleString()}</p>
+                <p class="text-xl text-teal font-bold lang-en">Estimated Building Cost: ${total.toLocaleString()}</p>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('hb-res').classList.remove('hidden');
+        }
+
+        // ================= 12-15. MULTI-ROOM CALCULATORS =================
+        let roomCounts = { light: 0, ac: 0, cer: 0, paint: 0 };
+
+        function addRoom(type) {
+            roomCounts[type]++;
+            const n = roomCounts[type];
+            const div = document.createElement('div');
+            div.className = 'room-entry';
+            div.innerHTML = `
+                <div class="flex justify-between items-center mb-2">
+                    <h3 class="font-bold text-sm text-navy"><span class="lang-ar">غرفة / مساحة #${n}</span><span class="lang-en">Room / Area #${n}</span></h3>
+                    ${n > 1 ? `<button onclick="this.closest('.room-entry').remove()" class="text-xs text-red-500 hover:underline font-bold">✕</button>` : ''}
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="text-xs font-semibold"><span class="lang-ar">الطول (متر):</span><span class="lang-en">Length (m):</span></label>
+                        <input type="number" step="0.1" class="input-field mb-0 ${type}-l" placeholder="5">
+                    </div>
+                    <div>
+                        <label class="text-xs font-semibold"><span class="lang-ar">العرض (متر):</span><span class="lang-en">Width (m):</span></label>
+                        <input type="number" step="0.1" class="input-field mb-0 ${type}-w" placeholder="4">
+                    </div>
+                </div>
+            `;
+            document.getElementById(`${type}-rooms`).appendChild(div);
+        }
+
+        function addPaintRoom() {
+            roomCounts.paint++;
+            const n = roomCounts.paint;
+            const div = document.createElement('div');
+            div.className = 'room-entry';
+            div.innerHTML = `
+                <div class="flex justify-between items-center mb-2">
+                    <h3 class="font-bold text-sm text-teal"><span class="lang-ar">غرفة صبغ #${n}</span><span class="lang-en">Paint Room #${n}</span></h3>
+                    ${n > 1 ? `<button onclick="this.closest('.room-entry').remove()" class="text-xs text-red-500 hover:underline font-bold">✕</button>` : ''}
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-2">
+                    <div><label class="text-xs font-semibold"><span class="lang-ar">الطول (متر):</span><span class="lang-en">Length (m):</span></label><input type="number" step="0.1" class="input-field mb-0 paint-l" placeholder="5"></div>
+                    <div><label class="text-xs font-semibold"><span class="lang-ar">العرض (متر):</span><span class="lang-en">Width (m):</span></label><input type="number" step="0.1" class="input-field mb-0 paint-w" placeholder="4"></div>
+                    <div><label class="text-xs font-semibold"><span class="lang-ar">الارتفاع (متر):</span><span class="lang-en">Height (m):</span></label><input type="number" step="0.1" class="input-field mb-0 paint-h" placeholder="3"></div>
+                </div>
+                <div class="grid grid-cols-2 gap-3 border-t pt-2">
+                    <div><label class="text-xs font-semibold"><span class="lang-ar">عرض النوافذ/الأبواب (م):</span><span class="lang-en">Windows/Doors Width (m):</span></label><input type="number" step="0.1" class="input-field mb-0 paint-win-w" value="0"></div>
+                    <div><label class="text-xs font-semibold"><span class="lang-ar">ارتفاع النوافذ/الأبواب (م):</span><span class="lang-en">Windows/Doors Height (m):</span></label><input type="number" step="0.1" class="input-field mb-0 paint-win-h" value="0"></div>
+                </div>
+            `;
+            document.getElementById('paint-rooms').appendChild(div);
+        }
+
+        function calcRooms(type) {
+            const ls = document.querySelectorAll(`.${type}-l`);
+            const ws = document.querySelectorAll(`.${type}-w`);
+            let total = 0, rowsAr = '', rowsEn = '';
+
+            for (let i = 0; i < ls.length; i++) {
+                const area = (parseFloat(ls[i].value) || 0) * (parseFloat(ws[i].value) || 0);
+                if (area <= 0) continue;
+                let val = 0, uAr = '', uEn = '';
+                if (type === 'light') { val = area * 250; uAr = 'لومن'; uEn = 'Lumens'; }
+                else if (type === 'ac') { val = (area * 800) / 12000; uAr = 'طن'; uEn = 'Tons'; }
+                else if (type === 'cer') { val = area * 1.1; uAr = 'م² (شامل الهدر)'; uEn = 'sqm (incl. waste)'; }
+                total += val;
+                rowsAr += `<p class="text-sm">غرفة ${i + 1} (${area.toFixed(1)} م²): <strong>${val.toFixed(2)} ${uAr}</strong></p>`;
+                rowsEn += `<p class="text-sm">Room ${i + 1} (${area.toFixed(1)} sqm): <strong>${val.toFixed(2)} ${uEn}</strong></p>`;
+            }
+            if (total <= 0) return;
+
+            let aiAr = '', aiEn = '', unitAr = '', unitEn = '';
+            if (type === 'light') {
+                unitAr = 'لومن'; unitEn = 'Lumens';
+                const watts = (total / 90).toFixed(0);
+                aiAr = `يعادل ذلك تقريباً ${watts} واط من مصابيح LED الموفرة للطاقة. اختر إضاءة دافئة (3000K) لغرف النوم ومحايدة (4000K) للصالات.`;
+                aiEn = `This equals roughly ${watts}W of LED lighting. Use warm white (3000K) for bedrooms and neutral white (4000K) for living areas.`;
+            } else if (type === 'ac') {
+                unitAr = 'طن تبريد'; unitEn = 'Tons';
+                const totalBtu = Math.round(total * 12000);
+                aiAr = `إجمالي القدرة يعادل ${totalBtu.toLocaleString()} BTU. في أجواء الخليج الحارة، يُفضل تقريب كل غرفة لأقرب وحدة قياسية أعلى (1.5 أو 2 أو 2.5 طن) واختيار مكيف Inverter.`;
+                aiEn = `Total capacity equals ${totalBtu.toLocaleString()} BTU. In hot GCC climates, round each room up to the nearest standard unit (1.5, 2, or 2.5 Ton) and choose Inverter AC.`;
+            } else {
+                unitAr = 'متر مربع'; unitEn = 'sqm';
+                aiAr = `تأكد من شراء جميع الكراتين من نفس رقم التشغيلة (Batch/Tone) لضمان تطابق درجة اللون تماماً.`;
+                aiEn = `Ensure all boxes come from the same batch/tone number so tile shades match consistently.`;
+            }
+
+            const shareTxt = isAr() ? `الإجمالي المطلوب: ${total.toFixed(2)} ${unitAr}` : `Total Required: ${total.toFixed(2)} ${unitEn}`;
+            document.getElementById(`${type}-res`).innerHTML = `
+                <div class="lang-ar">${rowsAr}<hr class="my-2"><p class="text-lg text-teal font-bold">الإجمالي لجميع الغرف: ${total.toFixed(2)} ${unitAr}</p></div>
+                <div class="lang-en">${rowsEn}<hr class="my-2"><p class="text-lg text-teal font-bold">Total for All Rooms: ${total.toFixed(2)} ${unitEn}</p></div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById(`${type}-res`).classList.remove('hidden');
+        }
+
+        function calcPaint() {
+            const ls = document.querySelectorAll('.paint-l');
+            const ws = document.querySelectorAll('.paint-w');
+            const hs = document.querySelectorAll('.paint-h');
+            const wWs = document.querySelectorAll('.paint-win-w');
+            const wHs = document.querySelectorAll('.paint-win-h');
+            let totalLiters = 0, rowsAr = '', rowsEn = '';
+
+            for (let i = 0; i < ls.length; i++) {
+                const l = parseFloat(ls[i].value) || 0;
+                const w = parseFloat(ws[i].value) || 0;
+                const h = parseFloat(hs[i].value) || 0;
+                const wallArea = (l + w) * 2 * h;
+                if (wallArea <= 0) continue;
+                const deduct = (parseFloat(wWs[i].value) || 0) * (parseFloat(wHs[i].value) || 0);
+                const netArea = Math.max(0, wallArea - deduct);
+                const liters = (netArea * 2) / 10;
+                totalLiters += liters;
+                rowsAr += `<p class="text-sm">غرفة ${i + 1} (صافي ${netArea.toFixed(1)} م²): <strong>${liters.toFixed(1)} لتر</strong></p>`;
+                rowsEn += `<p class="text-sm">Room ${i + 1} (Net ${netArea.toFixed(1)} sqm): <strong>${liters.toFixed(1)} L</strong></p>`;
+            }
+            if (totalLiters <= 0) return;
+
+            const drums18 = Math.floor(totalLiters / 18);
+            const rem4 = Math.ceil((totalLiters % 18) / 4);
+            const aiAr = `تحتاج تقريباً إلى ${drums18 > 0 ? drums18 + ' درام كبير (18 لتر) و ' : ''}${rem4} جالون (4 لتر). لا تنسَ طبقة البرايمر (الأساس) إذا كان الجدار جديداً.`;
+            const aiEn = `Suggested purchase: ${drums18 > 0 ? drums18 + '× 18L drum(s) + ' : ''}${rem4}× 4L gallon(s). Remember primer if painting fresh plaster.`;
+            const shareTxt = isAr() ? `إجمالي الصبغ المطلوب (وجهين): ${totalLiters.toFixed(1)} لتر` : `Total Paint Required (2 coats): ${totalLiters.toFixed(1)} Liters`;
+
+            document.getElementById('paint-res').innerHTML = `
+                <div class="lang-ar">${rowsAr}<hr class="my-2"><p class="text-lg text-teal font-bold">الإجمالي المطلوب (وجهين): ${totalLiters.toFixed(1)} لتر</p></div>
+                <div class="lang-en">${rowsEn}<hr class="my-2"><p class="text-lg text-teal font-bold">Total Required (2 coats): ${totalLiters.toFixed(1)} Liters</p></div>
+                ${renderAiBox(aiAr, aiEn)}
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('paint-res').classList.remove('hidden');
+        }
+
+        // ================= 16. DIMENSIONS CONVERTER =================
+        const toMeters = {
+            um: 1e-6, mm: 0.001, cm: 0.01, m: 1, km: 1000,
+            in: 0.0254, ft: 0.3048, yd: 0.9144, mi: 1609.344, nmi: 1852
+        };
+
+        function formatDim(num) {
+            if (num === 0) return '0';
+            if (Math.abs(num) < 0.0001 || Math.abs(num) >= 1e9) return num.toExponential(4);
+            return parseFloat(num.toFixed(6)).toString();
+        }
+
+        function calcDimensions() {
+            const val = parseFloat(document.getElementById('dim-val').value);
+            const f = document.getElementById('dim-from').value;
+            const t = document.getElementById('dim-to').value;
+            if (isNaN(val)) return;
+
+            const meters = val * toMeters[f];
+            const res = meters / toMeters[t];
+            const labels = selectTranslations.dimUnits[currentLang];
+
+            const quickGrid = Object.keys(toMeters).map(u => {
+                const conv = formatDim(meters / toMeters[u]);
+                return `<div class="bg-white p-2 rounded-lg border text-xs"><span class="text-slate-500 block">${labels[u]}</span><strong class="text-navy">${conv}</strong></div>`;
+            }).join('');
+
+            const shareTxt = `${val} ${f} = ${formatDim(res)} ${t}`;
+            document.getElementById('dim-res').innerHTML = `
+                <p class="text-xl text-teal font-bold mb-3">${val} ${labels[f]} = ${formatDim(res)} ${labels[t]}</p>
+                <p class="text-xs font-bold text-slate-500 mb-2"><span class="lang-ar">تحويل سريع لجميع الوحدات:</span><span class="lang-en">Quick All-Units Table:</span></p>
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">${quickGrid}</div>
+                ${renderShareButton(shareTxt)}
+            `;
+            document.getElementById('dim-res').classList.remove('hidden');
+        }
+
+        // ================= CONTACT FORM =================
+        function sendContact(via) {
+            const name = document.getElementById('ct-name').value.trim();
+            const sub = document.getElementById('ct-subject').value.trim() || 'A-Calc Inquiry';
+            const msg = document.getElementById('ct-msg').value.trim();
+            if (!msg) return;
+            const full = `${name ? 'Name: ' + name + '\n' : ''}Subject: ${sub}\n\n${msg}`;
+            if (via === 'whatsapp') {
+                window.open(`https://wa.me/96895511577?text=${encodeURIComponent(full)}`, '_blank');
+            } else {
+                window.location.href = `mailto:info@a-calc.com?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(full)}`;
+            }
+        }
+
+        // ================= INITIALIZE =================
+        addRoom('light'); addRoom('ac'); addRoom('cer'); addPaintRoom();
+        updateGoldDefaults();
+        renderGroceryCatalog();
+        renderGroceryCart();
+        updateSelectLabels();
+    </script>
+</body>
+</html>
